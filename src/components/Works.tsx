@@ -5,7 +5,7 @@ import { useTranslation } from "react-i18next";
 import { ExternalLink, ArrowRight } from "lucide-react";
 import { Link } from "react-router-dom";
 import { Button } from "../components/ui/button";
-import { allProjects } from "../data/allProjects";
+import { allProjects } from "../../public/data/allProjects";
 
 const displayProjects = allProjects.slice(0, 4);
 

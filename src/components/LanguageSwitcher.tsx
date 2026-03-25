@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { useTranslation } from "react-i18next";
+import { useNavigate, useLocation } from "react-router-dom";
 import { motion, AnimatePresence } from "framer-motion";
 import { Globe, ChevronDown } from "lucide-react";
 
@@ -11,17 +12,31 @@ const languages = [
 
 export default function LanguageSwitcher() {
   const { i18n } = useTranslation();
+  const navigate = useNavigate();
+  const location = useLocation();
   const [isOpen, setIsOpen] = useState(false);
 
   const currentLang = languages.find((l) => l.code === i18n.language) || languages[0];
 
-  const handleLanguageChange = (langCode: string) => {
+  const switchLanguage = (langCode: string) => {
+    // Update i18n
     i18n.changeLanguage(langCode);
+    // Store user preference for future visits
+    localStorage.setItem("userLang", langCode);
     setIsOpen(false);
-    
-    // Update document direction for RTL languages
-    document.documentElement.dir = langCode === "ar" ? "rtl" : "ltr";
-    document.documentElement.lang = langCode;
+
+    // Update the URL by replacing the language segment
+    const pathSegments = location.pathname.split("/");
+    const supportedLangs = ["en", "fr", "ar"];
+
+    if (supportedLangs.includes(pathSegments[1])) {
+      pathSegments[1] = langCode;
+    } else {
+      pathSegments.splice(1, 0, langCode);
+    }
+
+    const newPath = pathSegments.filter((segment) => segment !== "").join("/");
+    navigate(`/${newPath}`);
   };
 
   return (
@@ -47,7 +62,7 @@ export default function LanguageSwitcher() {
               className="fixed inset-0 z-40"
               onClick={() => setIsOpen(false)}
             />
-            
+
             {/* Dropdown */}
             <motion.div
               initial={{ opacity: 0, y: -10, scale: 0.95 }}
@@ -59,7 +74,7 @@ export default function LanguageSwitcher() {
               {languages.map((lang) => (
                 <button
                   key={lang.code}
-                  onClick={() => handleLanguageChange(lang.code)}
+                  onClick={() => switchLanguage(lang.code)}
                   className={`w-full flex items-center gap-3 px-4 py-3 text-sm transition-colors duration-200 ${
                     i18n.language === lang.code
                       ? "bg-primary/10 text-primary"

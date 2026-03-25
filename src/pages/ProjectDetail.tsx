@@ -7,7 +7,7 @@ import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
 import PageHero from "../components/PageHero";
 import { Button } from "../components/ui/button";
-import { getProjectById, allProjects } from "../data/allProjects";
+import { getProjectById, allProjects } from "../../public/data/allProjects";
 import ImageLightbox from "../components/ImageLightbox";
 
 const iconMap: Record<string, React.ElementType> = {

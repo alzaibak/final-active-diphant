@@ -8,7 +8,17 @@ import LanguageSwitcher from "./LanguageSwitcher";
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
+  const location = useLocation();
+
+  // Extract current language from URL (e.g., "en" from "/en/projects")
+  const currentLang = location.pathname.split("/")[1] || i18n.language;
+
+  const getLocalizedPath = (path: string) => {
+    if (path.startsWith(`/${currentLang}`)) return path;
+    if (path.startsWith("/#")) return `/${currentLang}${path}`;
+    return `/${currentLang}${path}`;
+  };
 
   const navLinks = [
     { name: t("nav.home"), href: "/" },
@@ -29,32 +39,33 @@ export default function Navbar() {
       <div className="section-container">
         <div className="flex items-center justify-between h-16 md:h-20">
           {/* Logo */}
-          <motion.a
-            href="/"
+          <Link
+            to={getLocalizedPath("/")}
             className="text-2xl font-bold text-foreground"
-            whileHover={{ scale: 1.02 }}
           >
             <span className="text-primary">Di</span>phant
-          </motion.a>
+          </Link>
 
           {/* Desktop Nav */}
           <div className="hidden md:flex items-center gap-8">
             {navLinks.map((link) => (
-              <a
+              <Link
                 key={link.name}
-                href={link.href}
+                to={getLocalizedPath(link.href)}
                 className="text-muted-foreground hover:text-foreground transition-colors duration-300 link-underline"
               >
                 {link.name}
-              </a>
+              </Link>
             ))}
           </div>
 
-          {/* Right Side */}
+          {/* Right Side (desktop) */}
           <div className="hidden md:flex items-center gap-4">
             <LanguageSwitcher />
             <Button variant="hero" size="default" asChild>
-              <Link to="/contact">{t("nav.getQuote")}</Link>
+              <Link to={getLocalizedPath("/contact")}>
+                {t("nav.getQuote")}
+              </Link>
             </Button>
           </div>
 
@@ -83,20 +94,26 @@ export default function Navbar() {
           >
             <div className="section-container py-6 flex flex-col gap-4">
               {navLinks.map((link, index) => (
-                <motion.a
+                <motion.div
                   key={link.name}
-                  href={link.href}
-                  onClick={() => setIsOpen(false)}
                   initial={{ opacity: 0, x: -20 }}
                   animate={{ opacity: 1, x: 0 }}
                   transition={{ delay: index * 0.1 }}
-                  className="text-lg text-muted-foreground hover:text-foreground transition-colors py-2"
                 >
-                  {link.name}
-                </motion.a>
+                  <Link
+                    to={getLocalizedPath(link.href)}
+                    onClick={() => setIsOpen(false)}
+                    className="text-lg text-muted-foreground hover:text-foreground transition-colors py-2 block"
+                  >
+                    {link.name}
+                  </Link>
+                </motion.div>
               ))}
               <Button variant="hero" size="lg" className="mt-4" asChild>
-                <Link to="/contact" onClick={() => setIsOpen(false)}>
+                <Link
+                  to={getLocalizedPath("/contact")}
+                  onClick={() => setIsOpen(false)}
+                >
                   {t("nav.getQuote")}
                 </Link>
               </Button>

@@ -2,20 +2,31 @@ import { motion } from "framer-motion";
 import { useState } from "react";
 import { useTranslation } from "react-i18next";
 import { ArrowUpRight, Filter } from "lucide-react";
-import { Link } from "react-router-dom";
+import { Link, useLocation } from "react-router-dom"; // ← added useLocation
 import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
 import PageHero from "../components/PageHero";
 import { Button } from "../components/ui/button";
-import { allProjects, categories } from "../data/allProjects";
+import { allProjects, categories } from "../../public/data/allProjects";
 
 const categoryKeys = ["all", "website", "webapp", "mobileapp", "marketing"];
 
 export default function Projects() {
   const { t, i18n } = useTranslation();
+  const location = useLocation(); // ← to get current language from URL
   const lang = i18n.language as 'en' | 'fr' | 'ar';
   const [activeCategory, setActiveCategory] = useState("all");
   const [hoveredId, setHoveredId] = useState<string | null>(null);
+
+  // Helper to get current language from URL (ensures consistency)
+  const currentLang = location.pathname.split("/")[1] || lang;
+
+  // Helper to build a language‑prefixed path
+  const getLocalizedPath = (path: string) => {
+    if (path.startsWith(`/${currentLang}`)) return path;
+    if (path.startsWith("/#")) return `/${currentLang}${path}`;
+    return `/${currentLang}${path}`;
+  };
 
   // Get localized text helper
   const getText = (obj: { en: string; fr: string; ar: string }) => obj[lang] || obj.en;
@@ -46,7 +57,7 @@ export default function Projects() {
         title={t("works.pageTitle")}
         subtitle={t("works.pageSubtitle")}
         showBackLink
-        backTo="/"
+        backTo={getLocalizedPath("/")} // ← fixed: back to language‑prefixed home
         backLabel={t("works.backToHome")}
       />
 
@@ -92,7 +103,8 @@ export default function Projects() {
                 onMouseLeave={() => setHoveredId(null)}
                 className="group relative rounded-2xl overflow-hidden cursor-pointer card-hover"
               >
-                <Link to={`/projects/${project.id}`}>
+                {/* Link now uses language‑prefixed path */}
+                <Link to={getLocalizedPath(`/projects/${project.id}`)}>
                   <div className="aspect-[4/3] overflow-hidden">
                     <motion.img
                       src={project.images[0]} 
@@ -155,10 +167,10 @@ export default function Projects() {
             <p className="body-md mb-8">{t("works.ctaSubtitle")}</p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Button variant="hero" size="lg" asChild>
-                <Link to="/contact">{t("works.contactUs")}</Link>
+                <Link to={getLocalizedPath("/contact")}>{t("works.contactUs")}</Link>
               </Button>
               <Button variant="heroOutline" size="lg" asChild>
-                <Link to="/">{t("works.backHome")}</Link>
+                <Link to={getLocalizedPath("/")}>{t("works.backHome")}</Link>
               </Button>
             </div>
           </motion.div>
