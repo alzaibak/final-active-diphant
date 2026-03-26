@@ -6,17 +6,18 @@ import { ExternalLink, ArrowRight } from "lucide-react";
 import { Link } from "react-router-dom";
 import { Button } from "../components/ui/button";
 import { allProjects } from "../../public/data/allProjects";
+import { useLocalizedPath } from "../hooks/useLocalizedPath"; 
 
 const displayProjects = allProjects.slice(0, 4);
 
 export default function Works() {
   const { t, i18n } = useTranslation();
   const lang = i18n.language as 'en' | 'fr' | 'ar';
+  const getLocalizedPath = useLocalizedPath(); 
   const ref = useRef(null);
   const isInView = useInView(ref, { once: true, margin: "-100px" });
   const [hoveredId, setHoveredId] = useState<string | null>(null);
 
-  // Helper function to get localized text
   const getText = (obj: { en: string; fr: string; ar: string }) => obj[lang] || obj.en;
 
   return (
@@ -33,21 +34,13 @@ export default function Works() {
             <span className="text-primary font-medium mb-4 block">{t("works.label")}</span>
             <h2 className="heading-lg">{t("works.title")}</h2>
           </div>
-          <p className="body-md max-w-md">
-            {t("works.subtitle")}
-          </p>
+          <p className="body-md max-w-md">{t("works.subtitle")}</p>
         </motion.div>
 
         {/* Projects Grid */}
-        <motion.div
-          ref={ref}
-          className="grid md:grid-cols-2 gap-6"
-        >
+        <motion.div ref={ref} className="grid md:grid-cols-2 gap-6">
           {displayProjects.map((project, index) => (
-            <Link
-              key={project.id}
-              to={`/projects/${project.id}`}
-            >
+            <Link key={project.id} to={getLocalizedPath(`/projects/${project.id}`)}>
               <motion.div
                 initial={{ opacity: 0, y: 40 }}
                 animate={isInView ? { opacity: 1, y: 0 } : {}}
@@ -58,8 +51,8 @@ export default function Works() {
               >
                 {/* Project Image */}
                 <div className="relative overflow-hidden">
-                  <img 
-                    src={project.images[0]} 
+                  <img
+                    src={project.images[0]}
                     alt={getText(project.title)}
                     className="w-full h-full object-fill transition-transform duration-500 group-hover:scale-110"
                   />
@@ -68,16 +61,18 @@ export default function Works() {
                     {getText(project.category)}
                   </span>
                 </div>
-                
+
                 {/* Content */}
                 <div className="relative p-6 flex flex-col flex-1 bg-card">
                   <div className="flex-1">
                     <h3 className="text-xl font-semibold text-foreground mb-2 group-hover:text-primary transition-colors duration-300">
                       {getText(project.title)}
                     </h3>
-                    <p className="text-muted-foreground text-sm line-clamp-2">{getText(project.description)}</p>
+                    <p className="text-muted-foreground text-sm line-clamp-2">
+                      {getText(project.description)}
+                    </p>
                   </div>
-                  
+
                   <div className="flex items-center justify-between mt-4 pt-4 border-t border-border/50">
                     <div className="flex flex-wrap gap-2">
                       {project.tags.slice(0, 2).map((tag) => (
@@ -89,7 +84,7 @@ export default function Works() {
                         </span>
                       ))}
                     </div>
-                    
+
                     <motion.div
                       initial={{ x: 0 }}
                       animate={hoveredId === project.id ? { x: 5 } : { x: 0 }}
@@ -112,7 +107,7 @@ export default function Works() {
           className="text-center mt-12"
         >
           <Button variant="heroOutline" size="lg" asChild>
-            <Link to="/projects">
+            <Link to={getLocalizedPath("/projects")}>
               {t("works.viewAll")}
               <ExternalLink className="w-4 h-4 ms-2" />
             </Link>

@@ -5,6 +5,7 @@ import { Link } from "react-router-dom";
 import { useTranslation } from "react-i18next";
 import { Globe, Smartphone, Code, Megaphone, ArrowRight } from "lucide-react";
 import { Button } from "../components/ui/button";
+import { useLocalizedPath } from "../hooks/useLocalizedPath"; // adjust path
 
 const serviceKeys = ["websites", "mobile", "webapps", "marketing"] as const;
 const serviceIcons = {
@@ -38,6 +39,7 @@ const cardVariants = {
 
 export default function Services() {
   const { t } = useTranslation();
+  const getLocalizedPath = useLocalizedPath(); // <-- use hook
   const ref = useRef(null);
   const isInView = useInView(ref, { once: true, margin: "-100px" });
 
@@ -56,12 +58,7 @@ export default function Services() {
           className="text-center max-w-2xl mx-auto mb-16"
         >
           <span className="text-xl md:text-2xl font-bold text-primary mb-4 block">{t("services.label")}</span>
-          {/*<h2 className="heading-lg mb-4">
-            {t("services.title")}
-          </h2>*/}
-          <p className="body-md  font-bold">
-            {t("services.subtitle")}
-          </p>
+          <p className="body-md font-bold">{t("services.subtitle")}</p>
         </motion.div>
 
         {/* Services Grid */}
@@ -105,7 +102,7 @@ export default function Services() {
           transition={{ duration: 0.6, delay: 0.4 }}
           className="text-center mt-12"
         >
-          <Link to="/services">
+          <Link to={getLocalizedPath("/services")}>
             <Button variant="heroOutline" size="lg">
               {t("services.cta2")}
               <ArrowRight className="w-5 h-5 rtl:rotate-180" />

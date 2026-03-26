@@ -2,6 +2,7 @@ import { motion } from "framer-motion";
 import { ArrowRight } from "lucide-react";
 import { Link } from "react-router-dom";
 import { useTranslation } from "react-i18next";
+import { useLocalizedPath } from "../hooks/useLocalizedPath"; // adjust path
 
 interface PageHeroProps {
   badge?: string;
@@ -24,6 +25,7 @@ export default function PageHero({
   backLabel,
 }: PageHeroProps) {
   const { t } = useTranslation();
+  const getLocalizedPath = useLocalizedPath(); // <-- use the hook
 
   return (
     <section className="pt-32 pb-24 relative overflow-hidden">
@@ -52,7 +54,7 @@ export default function PageHero({
         >
           {showBackLink && (
             <Link
-              to={backTo}
+              to={getLocalizedPath(backTo)}
               className="inline-flex items-center gap-2 text-muted-foreground hover:text-primary transition-colors mb-6"
             >
               <ArrowRight className="w-4 h-4 rotate-180 rtl:rotate-0" />

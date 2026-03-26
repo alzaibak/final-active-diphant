@@ -2,10 +2,13 @@ import { useEffect, useState } from "react";
 import { useTranslation } from "react-i18next";
 import { motion } from "framer-motion";
 import { ChevronDown, Sparkles } from "lucide-react";
+import { Link } from "react-router-dom"; // <-- import Link
 import { Button } from "../components/ui/button";
+import { useLocalizedPath } from "../hooks/useLocalizedPath"; // adjust path
 
 export default function Hero() {
   const { t, i18n } = useTranslation();
+  const getLocalizedPath = useLocalizedPath(); // <-- use hook
   const [currentTextIndex, setCurrentTextIndex] = useState(0);
   const [displayText, setDisplayText] = useState("");
   const [isDeleting, setIsDeleting] = useState(false);
@@ -14,7 +17,6 @@ export default function Hero() {
 
   useEffect(() => {
     const currentFullText = typewriterTexts[currentTextIndex];
-    
     const timeout = setTimeout(() => {
       if (!isDeleting) {
         if (displayText.length < currentFullText.length) {
@@ -43,34 +45,37 @@ export default function Hero() {
   }, [i18n.language]);
 
   return (
-    <section id="hero" className="relative min-h-screen flex items-center justify-center overflow-hidden bg-hero-gradient">
+    <section
+      id="hero"
+      className="relative min-h-screen flex items-center justify-center overflow-hidden bg-hero-gradient"
+    >
       {/* Background Glow Effects */}
       <div className="absolute inset-0 overflow-hidden">
-        <motion.div 
-          animate={{ 
+        <motion.div
+          animate={{
             scale: [1, 1.2, 1],
-            opacity: [0.3, 0.5, 0.3]
+            opacity: [0.3, 0.5, 0.3],
           }}
           transition={{ duration: 8, repeat: Infinity, ease: "easeInOut" }}
-          className="absolute top-1/4 start-1/4 w-96 h-96 bg-primary/20 rounded-full blur-3xl" 
+          className="absolute top-1/4 start-1/4 w-96 h-96 bg-primary/20 rounded-full blur-3xl"
         />
-        <motion.div 
-          animate={{ 
+        <motion.div
+          animate={{
             scale: [1.2, 1, 1.2],
-            opacity: [0.2, 0.4, 0.2]
+            opacity: [0.2, 0.4, 0.2],
           }}
           transition={{ duration: 10, repeat: Infinity, ease: "easeInOut" }}
-          className="absolute bottom-1/4 end-1/4 w-80 h-80 bg-accent/20 rounded-full blur-3xl" 
+          className="absolute bottom-1/4 end-1/4 w-80 h-80 bg-accent/20 rounded-full blur-3xl"
         />
       </div>
 
       {/* Grid Pattern */}
-      <div 
+      <div
         className="absolute inset-0 opacity-[0.03]"
         style={{
           backgroundImage: `linear-gradient(hsl(var(--foreground)) 1px, transparent 1px),
                            linear-gradient(90deg, hsl(var(--foreground)) 1px, transparent 1px)`,
-          backgroundSize: '60px 60px'
+          backgroundSize: "60px 60px",
         }}
       />
 
@@ -95,8 +100,6 @@ export default function Hero() {
             className="heading-xl mb-6"
           >
             <span className="text-foreground">{t("hero.title1")}</span>
-            {/*<br />
-            <span className="gradient-text">{t("hero.title2")}</span>*/}
           </motion.h1>
 
           {/* Subtitle */}
@@ -129,10 +132,10 @@ export default function Hero() {
             className="flex flex-col sm:flex-row gap-4 justify-center"
           >
             <Button variant="hero" size="xl" asChild>
-              <a href="/contact">{t("hero.cta1")}</a>
+              <Link to={getLocalizedPath("/contact")}>{t("hero.cta1")}</Link>
             </Button>
             <Button variant="heroOutline" size="xl" asChild>
-              <a href="/services">{t("hero.cta2")}</a>
+              <Link to={getLocalizedPath("/services")}>{t("hero.cta2")}</Link>
             </Button>
           </motion.div>
         </div>

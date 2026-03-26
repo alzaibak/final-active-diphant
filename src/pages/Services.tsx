@@ -3,6 +3,7 @@ import { useInView } from "framer-motion";
 import { useRef } from "react";
 import { Link } from "react-router-dom";
 import { useTranslation } from "react-i18next";
+import { useLocation } from "react-router-dom";  // <-- added for language detection
 import { 
   Globe, 
   Smartphone, 
@@ -72,7 +73,18 @@ const itemVariants = {
 };
 
 export default function Services() {
-  const { t } = useTranslation();
+  const { t, i18n } = useTranslation();
+  const location = useLocation();
+
+  // ----- Language‑aware path builder -----
+  const currentLang = location.pathname.split("/")[1] || i18n.language;
+  const getLocalizedPath = (path: string) => {
+    if (path.startsWith(`/${currentLang}`)) return path;
+    if (path.startsWith("/#")) return `/${currentLang}${path}`;
+    return `/${currentLang}${path}`;
+  };
+  // -----------------------------------------------------------
+
   const servicesRef = useRef(null);
   const processRef = useRef(null);
   const whyUsRef = useRef(null);
@@ -97,7 +109,7 @@ export default function Services() {
       {/* CTA Buttons */}
       <div className="section-container mb-16">
         <div className="flex flex-wrap justify-center gap-4">
-          <Link to="/contact">
+          <Link to={getLocalizedPath("/contact")}>
             <Button variant="hero" size="lg">
               {t("services.cta1")}
               <ArrowRight className="w-5 h-5 rtl:rotate-180" />
@@ -200,7 +212,7 @@ export default function Services() {
         </div>
       </section>
 
-      {/* Service Process Section - Replaces Testimonials */}
+      {/* Service Process Section */}
       <ServiceProcess />
 
       {/* CTA Section */}
@@ -221,7 +233,7 @@ export default function Services() {
               <p className="body-md max-w-xl mx-auto mb-8">
                 {t("services.cta.subtitle")}
               </p>
-              <Link to="/contact">
+              <Link to={getLocalizedPath("/contact")}>
                 <Button variant="hero" size="lg">
                   {t("services.cta.button")}
                   <ArrowRight className="w-5 h-5 rtl:rotate-180" />
