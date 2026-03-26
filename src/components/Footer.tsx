@@ -2,6 +2,7 @@ import { motion } from "framer-motion";
 import { useTranslation } from "react-i18next";
 import { Facebook, Instagram, Linkedin, Twitter, ArrowUp } from "lucide-react";
 import { Link } from "react-router-dom";
+import { useLocalizedPath } from "../hooks/useLocalizedPath"; // adjust path
 
 const socialLinks = [
   { icon: Facebook, href: "#", label: "Facebook" },
@@ -12,6 +13,7 @@ const socialLinks = [
 
 export default function Footer() {
   const { t } = useTranslation();
+  const getLocalizedPath = useLocalizedPath(); // <-- language‑aware path builder
 
   const footerLinks = {
     services: [
@@ -21,12 +23,12 @@ export default function Footer() {
       { name: t("services.items.marketing.title"), href: "/services" },
     ],
     company: [
-    { name: t("nav.home"), href: "/" },
-    { name: t("nav.services"), href: "/services" },
-    { name: t("nav.about"), href: "/#about" },
-    { name: t("nav.projects"), href: "/projects" },
-    { name: t("nav.team"), href: "/team" },
-    { name: t("nav.contact"), href: "/contact" },
+      { name: t("nav.home"), href: "/" },
+      { name: t("nav.services"), href: "/services" },
+      { name: t("nav.about"), href: "/#about" },
+      { name: t("nav.projects"), href: "/projects" },
+      { name: t("nav.team"), href: "/team" },
+      { name: t("nav.contact"), href: "/contact" },
     ],
   };
 
@@ -40,7 +42,10 @@ export default function Footer() {
         <div className="grid md:grid-cols-4 gap-12">
           {/* Brand */}
           <div className="md:col-span-2">
-            <Link to="/" className="text-2xl font-bold text-foreground mb-4 block">
+            <Link
+              to={getLocalizedPath("/")}
+              className="text-2xl font-bold text-foreground mb-4 block"
+            >
               <span className="text-primary">Di</span>phant
             </Link>
             <p className="text-muted-foreground max-w-sm mb-6">
@@ -64,12 +69,14 @@ export default function Footer() {
 
           {/* Services Links */}
           <div>
-            <h4 className="font-semibold text-foreground mb-4">{t("footer.servicesTitle")}</h4>
+            <h4 className="font-semibold text-foreground mb-4">
+              {t("footer.servicesTitle")}
+            </h4>
             <ul className="space-y-3">
               {footerLinks.services.map((link) => (
                 <li key={link.name}>
                   <Link
-                    to={link.href}
+                    to={getLocalizedPath(link.href)}
                     className="text-muted-foreground hover:text-primary transition-colors duration-300"
                   >
                     {link.name}
@@ -81,12 +88,14 @@ export default function Footer() {
 
           {/* Company Links */}
           <div>
-            <h4 className="font-semibold text-foreground mb-4">{t("footer.companyTitle")}</h4>
+            <h4 className="font-semibold text-foreground mb-4">
+              {t("footer.companyTitle")}
+            </h4>
             <ul className="space-y-3">
               {footerLinks.company.map((link) => (
                 <li key={link.name}>
                   <Link
-                    to={link.href}
+                    to={getLocalizedPath(link.href)}
                     className="text-muted-foreground hover:text-primary transition-colors duration-300"
                   >
                     {link.name}
@@ -102,7 +111,7 @@ export default function Footer() {
           <p className="text-sm text-muted-foreground">
             © {new Date().getFullYear()} Diphant. {t("footer.copyright")}
           </p>
-          
+
           <motion.button
             onClick={scrollToTop}
             whileHover={{ scale: 1.05 }}

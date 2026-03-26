@@ -2,14 +2,17 @@ import { motion } from "framer-motion";
 import { useInView } from "framer-motion";
 import { useRef } from "react";
 import { useTranslation } from "react-i18next";
+import { Link } from "react-router-dom"; // <-- import Link for internal navigation
 import { Button } from "../components/ui/button";
 import { DollarSign, Zap, HeadphonesIcon, Shield } from "lucide-react";
+import { useLocalizedPath } from "../hooks/useLocalizedPath"; // adjust path
 
 const whyUsIcons = [DollarSign, Zap, HeadphonesIcon, Shield];
 const whyUsKeys = ["lowPrice", "rapidity", "support", "quality"];
 
 export default function About() {
   const { t } = useTranslation();
+  const getLocalizedPath = useLocalizedPath(); // <-- use hook
   const ref = useRef(null);
   const isInView = useInView(ref, { once: true, margin: "-100px" });
 
@@ -43,7 +46,7 @@ export default function About() {
               className="mt-8"
             >
               <Button variant="hero" size="lg" asChild>
-                <a href="/contact">{t("about.cta")}</a>
+                <Link to={getLocalizedPath("/contact")}>{t("about.cta")}</Link>
               </Button>
             </motion.div>
           </motion.div>

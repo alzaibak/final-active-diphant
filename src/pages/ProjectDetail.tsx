@@ -9,6 +9,7 @@ import PageHero from "../components/PageHero";
 import { Button } from "../components/ui/button";
 import { getProjectById, allProjects } from "../../public/data/allProjects";
 import ImageLightbox from "../components/ImageLightbox";
+import { useLocalizedPath } from "../hooks/useLocalizedPath"; // adjust path
 
 const iconMap: Record<string, React.ElementType> = {
   ShoppingCart, CreditCard, Briefcase,Layout, Smartphone, Navigation, Zap,  Package, Heart, Dumbbell, TrendingUp, Users, BarChart3, FileText, Lightbulb, Thermometer, Shield
@@ -21,6 +22,7 @@ export default function ProjectDetail() {
   const { pathname } = useLocation();
   const [selectedImage, setSelectedImage] = useState(0);
   const [lightboxOpen, setLightboxOpen] = useState(false);
+  const getLocalizedPath = useLocalizedPath(); // <-- use hook
 
   // Scroll to top when project changes
   useEffect(() => {
@@ -36,7 +38,7 @@ export default function ProjectDetail() {
           <h1 className="text-4xl font-bold text-foreground mb-4">{t("projectDetail.notFound")}</h1>
           <p className="text-muted-foreground mb-8">{t("projectDetail.notFoundDesc")}</p>
           <Button variant="hero" asChild>
-            <Link to="/projects">{t("projectDetail.viewAll")}</Link>
+            <Link to={getLocalizedPath("/projects")}>{t("projectDetail.viewAll")}</Link>
           </Button>
         </div>
       </div>
@@ -304,7 +306,7 @@ export default function ProjectDetail() {
                   {t("projectDetail.similarProjectCta")}
                 </p>
                 <Button variant="hero" className="w-full" asChild>
-                  <Link to="/contact">{t("projectDetail.contactUs")}</Link>
+                  <Link to={getLocalizedPath("/contact")}>{t("projectDetail.contactUs")}</Link>
                 </Button>
               </div>
             </motion.div>
@@ -318,7 +320,7 @@ export default function ProjectDetail() {
           <div className="flex flex-col sm:flex-row justify-between gap-6">
             {prevProject ? (
               <Link
-                to={`/projects/${prevProject.id}`}
+                to={getLocalizedPath(`/projects/${prevProject.id}`)}
                 className="group flex items-center gap-4 p-4 rounded-xl hover:bg-secondary/50 transition-colors"
               >
                 <div className="w-10 h-10 rounded-full bg-secondary flex items-center justify-center group-hover:bg-primary transition-colors">
@@ -335,7 +337,7 @@ export default function ProjectDetail() {
 
             {nextProject && (
               <Link
-                to={`/projects/${nextProject.id}`}
+                to={getLocalizedPath(`/projects/${nextProject.id}`)}
                 className="group flex items-center gap-4 p-4 rounded-xl hover:bg-secondary/50 transition-colors sm:flex-row-reverse sm:text-end"
               >
                 <div className="w-10 h-10 rounded-full bg-secondary flex items-center justify-center group-hover:bg-primary transition-colors">
