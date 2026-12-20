@@ -1,0 +1,156 @@
+{
+  "order": 2,
+  "title": {
+    "en": "E-Tendering — B2B Procurement Platform",
+    "fr": "E-Tendering — Plateforme de marchés B2B",
+    "ar": "E-Tendering — منصة المناقصات الإلكترونية B2B"
+  },
+  "category": "webapp",
+  "description": {
+    "en": "B2B e-tendering platform: tenders, verified seller offers, negotiation, purchase orders and admin dashboard.",
+    "fr": "Plateforme d'e-tendering B2B : appels d'offres, offres de vendeurs vérifiés, négociation, bons de commande et tableau de bord admin.",
+    "ar": "منصة مناقصات إلكترونية B2B: طلبات عروض، عروض بائعين موثقين، تفاوض، أوامر شراء ولوحة تحكم."
+  },
+  "fullDescription": {
+    "en": "A B2B e-tendering platform for public and private procurement. Buyers publish structured tenders (product, quantities, delivery and required documents), compare offers from verified sellers, negotiate, shortlist and formalise the award with a purchase order. Sellers manage their offers, sales, negotiations and orders from their own workspace. An admin dashboard verifies organisations and monitors activity. The front end uses React and TypeScript; the REST API runs on Node.js, Express and PostgreSQL.",
+    "fr": "Une plateforme d'e-tendering B2B pour les achats publics et privés. Les acheteurs publient des appels d'offres structurés (produit, quantités, livraison et documents demandés), comparent les offres de vendeurs vérifiés, négocient, présélectionnent puis formalisent l'attribution par un bon de commande. Les vendeurs gèrent leurs offres, leurs ventes, leurs négociations et leurs commandes depuis leur propre espace. Un tableau de bord administrateur vérifie les organisations et suit l'activité. Le front utilise React et TypeScript ; l'API REST repose sur Node.js, Express et PostgreSQL.",
+    "ar": "منصة مناقصات إلكترونية B2B للمشتريات العامة والخاصة. ينشر المشترون طلبات عروض منظمة (المنتج، الكميات، التسليم والوثائق المطلوبة)، ويقارنون عروض البائعين الموثقين، ويتفاوضون، ثم يختارون ويُثبتون الإسناد بأمر شراء. يدير البائعون عروضهم ومبيعاتهم ومفاوضاتهم وطلباتهم من مساحتهم الخاصة. تتحقق لوحة تحكم المسؤول من المؤسسات وتتابع النشاط. الواجهة مبنية بـ React وTypeScript، وواجهة API تعمل بـ Node.js وExpress وPostgreSQL."
+  },
+  "tags": ["React", "TypeScript", "Vite", "Tailwind CSS", "Node.js", "Express", "PostgreSQL", "Stripe"],
+  "year": "2026",
+  "liveUrl": "",
+  "images": [],
+  "captions": {
+    "01-accueil.jpg": {
+      "en": "Homepage — from tender to award",
+      "fr": "Page d'accueil — de l'appel d'offres à l'attribution",
+      "ar": "الصفحة الرئيسية — من طلب العرض إلى الإسناد"
+    },
+    "02-espace-acheteur.jpg": {
+      "en": "Buyer dashboard",
+      "fr": "Tableau de bord acheteur",
+      "ar": "لوحة تحكم المشتري"
+    },
+    "03-appels-offres.jpg": {
+      "en": "Buyer tenders",
+      "fr": "Appels d'offres de l'acheteur",
+      "ar": "طلبات عروض المشتري"
+    },
+    "04-commandes-acheteur.jpg": {
+      "en": "Buyer orders and payments",
+      "fr": "Commandes et paiements de l'acheteur",
+      "ar": "طلبات المشتري ومدفوعاته"
+    },
+    "05-annonces-vendeurs.jpg": {
+      "en": "Seller listings",
+      "fr": "Annonces des vendeurs",
+      "ar": "إعلانات البائعين"
+    },
+    "06-espace-vendeur.jpg": {
+      "en": "Seller dashboard",
+      "fr": "Tableau de bord vendeur",
+      "ar": "لوحة تحكم البائع"
+    },
+    "07-ventes-vendeur.jpg": {
+      "en": "Seller sales and offers",
+      "fr": "Ventes et offres du vendeur",
+      "ar": "مبيعات البائع وعروضه"
+    },
+    "08-commandes-vendeur.jpg": {
+      "en": "Seller orders",
+      "fr": "Commandes du vendeur",
+      "ar": "طلبات البائع"
+    },
+    "09-admin-dashboard.jpg": {
+      "en": "Admin dashboard",
+      "fr": "Tableau de bord admin",
+      "ar": "لوحة تحكم المسؤول"
+    }
+  },
+  "features": [
+    {
+      "icon": "FileText",
+      "title": { "en": "Structured tenders", "fr": "Appels d'offres structurés", "ar": "طلبات عروض منظمة" },
+      "description": {
+        "en": "Product, quantities, delivery and required documents in one file.",
+        "fr": "Produit, quantités, livraison et documents demandés dans un seul dossier.",
+        "ar": "المنتج والكميات والتسليم والوثائق المطلوبة في ملف واحد."
+      }
+    },
+    {
+      "icon": "BadgeCheck",
+      "title": { "en": "Verified sellers", "fr": "Vendeurs vérifiés", "ar": "بائعون موثقون" },
+      "description": {
+        "en": "Seller organisations are checked before they can submit offers.",
+        "fr": "Les organisations vendeuses sont contrôlées avant de pouvoir soumettre leurs offres.",
+        "ar": "يتم التحقق من مؤسسات البائعين قبل السماح لهم بتقديم العروض."
+      }
+    },
+    {
+      "icon": "Handshake",
+      "title": { "en": "Built-in negotiation", "fr": "Négociation intégrée", "ar": "تفاوض مدمج" },
+      "description": {
+        "en": "Buyers and sellers negotiate, compare and shortlist offers in one place.",
+        "fr": "Acheteurs et vendeurs négocient, comparent et présélectionnent les offres au même endroit.",
+        "ar": "يتفاوض المشترون والبائعون ويقارنون العروض ويختارونها في مكان واحد."
+      }
+    },
+    {
+      "icon": "ClipboardList",
+      "title": { "en": "Purchase orders", "fr": "Bons de commande", "ar": "أوامر الشراء" },
+      "description": {
+        "en": "The award is formalised with a clear, traceable purchase order.",
+        "fr": "L'attribution est formalisée par un bon de commande clair et traçable.",
+        "ar": "يُثبت الإسناد بأمر شراء واضح وقابل للتتبع."
+      }
+    },
+    {
+      "icon": "Wallet",
+      "title": { "en": "Staged payments", "fr": "Paiements par tranches", "ar": "دفع على أقساط" },
+      "description": {
+        "en": "Follow payments and financing tranches for each order.",
+        "fr": "Suivre les paiements et les tranches de financement de chaque commande.",
+        "ar": "متابعة المدفوعات وأقساط التمويل لكل طلب."
+      }
+    },
+    {
+      "icon": "LayoutDashboard",
+      "title": { "en": "Admin console", "fr": "Console d'administration", "ar": "لوحة الإدارة" },
+      "description": {
+        "en": "Verify organisations and monitor tenders, offers and orders from one console.",
+        "fr": "Vérifier les organisations et suivre les appels d'offres, les offres et les commandes depuis une seule console.",
+        "ar": "التحقق من المؤسسات ومتابعة طلبات العروض والعروض والطلبات من لوحة واحدة."
+      }
+    },
+    {
+      "icon": "Shield",
+      "title": { "en": "Role-based security", "fr": "Sécurité par rôles", "ar": "أمان حسب الأدوار" },
+      "description": {
+        "en": "Separate buyer, seller and admin access with strong authentication.",
+        "fr": "Accès distincts acheteur, vendeur et admin avec authentification renforcée.",
+        "ar": "صلاحيات منفصلة للمشتري والبائع والمسؤول مع مصادقة قوية."
+      }
+    },
+    {
+      "icon": "BarChart3",
+      "title": { "en": "Traceable decisions", "fr": "Décisions traçables", "ar": "قرارات قابلة للتتبع" },
+      "description": {
+        "en": "Every step from publication to award is recorded and visible.",
+        "fr": "Chaque étape, de la publication à l'attribution, est enregistrée et visible.",
+        "ar": "كل خطوة من النشر إلى الإسناد مسجلة ومرئية."
+      }
+    }
+  ],
+  "overview": {
+    "title": {
+      "en": "Purchasing, made transparent",
+      "fr": "Des achats plus transparents",
+      "ar": "مشتريات أكثر شفافية"
+    },
+    "description": {
+      "en": "The platform connects buyers and verified sellers around one clear process: publish a tender, receive structured offers, negotiate, award and pay. Each organisation works in its own secure workspace, while the admin console verifies accounts and monitors activity.",
+      "fr": "La plateforme relie les acheteurs et les vendeurs vérifiés autour d'un processus clair : publier un appel d'offres, recevoir des offres structurées, négocier, attribuer et payer. Chaque organisation travaille dans son espace sécurisé, tandis que la console d'administration vérifie les comptes et suit l'activité.",
+      "ar": "تربط المنصة المشترين بالبائعين الموثقين ضمن مسار واضح: نشر طلب العروض، استقبال عروض منظمة، التفاوض، الإسناد ثم الدفع. تعمل كل مؤسسة في مساحتها الآمنة، بينما تتحقق لوحة الإدارة من الحسابات وتتابع النشاط."
+    }
+  }
+}

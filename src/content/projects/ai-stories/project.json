@@ -1,0 +1,133 @@
+{
+  "order": 1,
+  "title": {
+    "en": "Stories — Storytelling Platform",
+    "fr": "Stories — Plateforme de récits interactifs",
+    "ar": "Stories — منصة قصص تفاعلية"
+  },
+  "category": "webapp",
+  "description": {
+    "en": "Storytelling platform with episodes, quizzes, e-books and an admin dashboard.",
+    "fr": "Plateforme de récits par épisodes, quiz, e-books et tableau de bord d'administration.",
+    "ar": "منصة قصص على شكل حلقات مع اختبارات وكتب إلكترونية ولوحة تحكم."
+  },
+  "fullDescription": {
+    "en": "A storytelling platform to read and sell stories. Readers discover stories told in episodes, read online, answer quizzes and buy e-books and printed books. The platform is available in French, English and Arabic with a full right-to-left layout. An admin dashboard manages stories, quizzes, books, users, subscriptions, payments and access rights.",
+    "fr": "Une plateforme de récits à lire et à vendre. Les lecteurs découvrent des histoires racontées par épisodes, lisent en ligne, répondent à des quiz et achètent des e-books et des livres papier. La plateforme est disponible en français, anglais et arabe avec un affichage complet de droite à gauche. Un espace d'administration gère les histoires, les quiz, les livres, les utilisateurs, les abonnements, les paiements et les droits d'accès.",
+    "ar": "منصة قصص للقراءة والبيع. يكتشف القراء قصصًا تُروى على شكل حلقات، ويقرؤون عبر الإنترنت، ويجيبون عن اختبارات، ويشترون كتبًا إلكترونية وكتبًا ورقية. المنصة متاحة بالفرنسية والإنجليزية والعربية مع تخطيط كامل من اليمين إلى اليسار. تدير لوحة التحكم القصص والاختبارات والكتب والمستخدمين والاشتراكات والمدفوعات وحقوق الوصول."
+  },
+  "tags": ["React", "TypeScript", "Vite", "Node.js", "Express", "MySQL", "Stripe", "PayPal", "Capacitor"],
+  "year": "2026",
+  "liveUrl": "",
+  "images": [],
+  "captions": {
+    "01-accueil.jpg": {
+      "en": "Homepage",
+      "fr": "Page d'accueil",
+      "ar": "الصفحة الرئيسية"
+    },
+    "02-histoires.jpg": {
+      "en": "Stories catalogue",
+      "fr": "Catalogue des histoires",
+      "ar": "فهرس القصص"
+    },
+    "03-detail-histoire.jpg": {
+      "en": "Story detail page",
+      "fr": "Fiche d'une histoire",
+      "ar": "صفحة تفاصيل القصة"
+    },
+    "04-lecture.jpg": {
+      "en": "Reading page",
+      "fr": "Page de lecture",
+      "ar": "صفحة القراءة"
+    },
+    "05-quiz.jpg": {
+      "en": "Quiz at the end of a story",
+      "fr": "Quiz à la fin d'une histoire",
+      "ar": "اختبار في نهاية القصة"
+    },
+    "06-admin-dashboard.jpg": {
+      "en": "Admin dashboard",
+      "fr": "Tableau de bord admin",
+      "ar": "لوحة تحكم المسؤول"
+    },
+    "07-admin-histoires.jpg": {
+      "en": "Managing stories",
+      "fr": "Gestion des histoires",
+      "ar": "إدارة القصص"
+    },
+    "08-admin-quiz.jpg": {
+      "en": "Managing quizzes",
+      "fr": "Gestion des quiz",
+      "ar": "إدارة الاختبارات"
+    }
+  },
+  "features": [
+    {
+      "icon": "BookOpen",
+      "title": { "en": "Episode-based reading", "fr": "Lecture par épisodes", "ar": "قراءة على شكل حلقات" },
+      "description": {
+        "en": "Stories split into episodes with reading progress tracking.",
+        "fr": "Histoires découpées en épisodes avec suivi de progression.",
+        "ar": "قصص مقسمة إلى حلقات مع متابعة تقدم القراءة."
+      }
+    },
+    {
+      "icon": "GraduationCap",
+      "title": { "en": "Interactive quizzes", "fr": "Quiz interactifs", "ar": "اختبارات تفاعلية" },
+      "description": {
+        "en": "Quizzes at the end of each story to learn while having fun.",
+        "fr": "Des quiz à la fin des histoires pour apprendre en s'amusant.",
+        "ar": "اختبارات في نهاية كل قصة للتعلم بطريقة ممتعة."
+      }
+    },
+    {
+      "icon": "Languages",
+      "title": { "en": "Trilingual FR · EN · AR", "fr": "Trilingue FR · EN · AR", "ar": "ثلاث لغات: FR · EN · AR" },
+      "description": {
+        "en": "Interface and content in French, English and Arabic with RTL support.",
+        "fr": "Interface et contenus en français, anglais et arabe avec support RTL.",
+        "ar": "واجهة ومحتوى بالفرنسية والإنجليزية والعربية مع دعم RTL."
+      }
+    },
+    {
+      "icon": "BookMarked",
+      "title": { "en": "E-books & books", "fr": "E-books & livres", "ar": "كتب إلكترونية وكتب ورقية" },
+      "description": {
+        "en": "Sell e-books and printed books from the same platform.",
+        "fr": "Vendre des e-books et des livres papier depuis la même plateforme.",
+        "ar": "بيع الكتب الإلكترونية والكتب الورقية من المنصة نفسها."
+      }
+    },
+    {
+      "icon": "CreditCard",
+      "title": { "en": "Online payments", "fr": "Paiements en ligne", "ar": "مدفوعات إلكترونية" },
+      "description": {
+        "en": "Subscriptions, book sales and donations via Stripe and PayPal.",
+        "fr": "Abonnements, vente de livres et dons via Stripe et PayPal.",
+        "ar": "اشتراكات وبيع الكتب والتبرعات عبر Stripe وPayPal."
+      }
+    },
+    {
+      "icon": "LayoutDashboard",
+      "title": { "en": "Editorial admin", "fr": "Administration éditoriale", "ar": "لوحة تحكم تحريرية" },
+      "description": {
+        "en": "Manage stories, quizzes, books, users and access rights from one dashboard.",
+        "fr": "Gérer histoires, quiz, livres, utilisateurs et droits d'accès depuis un seul tableau de bord.",
+        "ar": "إدارة القصص والاختبارات والكتب والمستخدمين وحقوق الوصول من لوحة واحدة."
+      }
+    }
+  ],
+  "overview": {
+    "title": {
+      "en": "A complete reading experience",
+      "fr": "Une expérience de lecture complète",
+      "ar": "تجربة قراءة متكاملة"
+    },
+    "description": {
+      "en": "The platform brings together stories, quizzes, subscriptions, e-books and reading progress in one place. Every story is reviewed before publication, available in three languages and designed to be read comfortably on a phone as well as on a computer.",
+      "fr": "La plateforme réunit histoires, quiz, abonnements, e-books et progression de lecture au même endroit. Chaque histoire est validée avant publication, disponible en trois langues et pensée pour être lue confortablement sur téléphone comme sur ordinateur.",
+      "ar": "تجمع المنصة القصص والاختبارات والاشتراكات والكتب الإلكترونية وتقدم القراءة في مكان واحد. تُراجع كل قصة قبل نشرها، وتتوفر بثلاث لغات، وهي مصممة للقراءة المريحة على الهاتف والحاسوب."
+    }
+  }
+}

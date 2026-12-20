@@ -21,7 +21,6 @@ import {
   Award,
   BarChart3
 } from "lucide-react";
-import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
 import PageHero from "../components/PageHero";
 import ServiceProcess from "../components/ServiceProcess";
@@ -97,7 +96,6 @@ export default function Services() {
 
   return (
     <div className="min-h-screen bg-background">
-      <Navbar />
 
       {/* Hero Section */}
       <PageHero

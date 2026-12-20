@@ -1,164 +1,273 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:xhtml="http://www.w3.org/1999/xhtml">
-
-  <!-- ==================== ENGLISH ==================== -->
-  <!-- Static pages -->
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://diphant.fr/en/</loc>
-    <lastmod>2025-03-01</lastmod>
-    <changefreq>weekly</changefreq>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://diphant.fr/en/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://diphant.fr/fr/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://diphant.fr/ar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://diphant.fr/en/"/>
     <priority>1.0</priority>
   </url>
-  <url>
-    <loc>https://diphant.fr/en/services</loc>
-    <lastmod>2025-03-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://diphant.fr/en/projects</loc>
-    <lastmod>2025-03-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://diphant.fr/en/team</loc>
-    <lastmod>2025-03-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://diphant.fr/en/contact</loc>
-    <lastmod>2025-03-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <!-- Dynamic project pages (English) -->
-  <url>
-    <loc>https://diphant.fr/en/projects/architecture-website</loc>
-    <lastmod>2025-03-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://diphant.fr/en/projects/ecommerce-webapp</loc>
-    <lastmod>2025-03-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://diphant.fr/en/projects/online-notes-app</loc>
-    <lastmod>2025-03-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <!-- ==================== FRENCH ==================== -->
-  <!-- Static pages -->
   <url>
     <loc>https://diphant.fr/fr/</loc>
-    <lastmod>2025-03-01</lastmod>
-    <changefreq>weekly</changefreq>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://diphant.fr/en/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://diphant.fr/fr/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://diphant.fr/ar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://diphant.fr/en/"/>
     <priority>1.0</priority>
   </url>
-  <url>
-    <loc>https://diphant.fr/fr/services</loc>
-    <lastmod>2025-03-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.8</priority>
-  </url>
-  <url>
-    <loc>https://diphant.fr/fr/projects</loc>
-    <lastmod>2025-03-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://diphant.fr/fr/team</loc>
-    <lastmod>2025-03-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://diphant.fr/fr/contact</loc>
-    <lastmod>2025-03-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <!-- Dynamic project pages (French) -->
-  <url>
-    <loc>https://diphant.fr/fr/projects/architecture-website</loc>
-    <lastmod>2025-03-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://diphant.fr/fr/projects/ecommerce-webapp</loc>
-    <lastmod>2025-03-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://diphant.fr/fr/projects/online-notes-app</loc>
-    <lastmod>2025-03-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.6</priority>
-  </url>
-
-  <!-- ==================== ARABIC ==================== -->
-  <!-- Static pages -->
   <url>
     <loc>https://diphant.fr/ar/</loc>
-    <lastmod>2025-03-01</lastmod>
-    <changefreq>weekly</changefreq>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://diphant.fr/en/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://diphant.fr/fr/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://diphant.fr/ar/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://diphant.fr/en/"/>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://diphant.fr/ar/services</loc>
-    <lastmod>2025-03-01</lastmod>
-    <changefreq>monthly</changefreq>
+    <loc>https://diphant.fr/en/services/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://diphant.fr/en/services/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://diphant.fr/fr/services/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://diphant.fr/ar/services/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://diphant.fr/en/services/"/>
     <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://diphant.fr/ar/projects</loc>
-    <lastmod>2025-03-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <loc>https://diphant.fr/fr/services/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://diphant.fr/en/services/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://diphant.fr/fr/services/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://diphant.fr/ar/services/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://diphant.fr/en/services/"/>
+    <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://diphant.fr/ar/team</loc>
-    <lastmod>2025-03-01</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
+    <loc>https://diphant.fr/ar/services/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://diphant.fr/en/services/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://diphant.fr/fr/services/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://diphant.fr/ar/services/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://diphant.fr/en/services/"/>
+    <priority>0.8</priority>
   </url>
   <url>
-    <loc>https://diphant.fr/ar/contact</loc>
-    <lastmod>2025-03-01</lastmod>
-    <changefreq>monthly</changefreq>
+    <loc>https://diphant.fr/en/projects/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://diphant.fr/en/projects/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://diphant.fr/fr/projects/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://diphant.fr/ar/projects/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://diphant.fr/en/projects/"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://diphant.fr/fr/projects/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://diphant.fr/en/projects/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://diphant.fr/fr/projects/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://diphant.fr/ar/projects/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://diphant.fr/en/projects/"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://diphant.fr/ar/projects/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://diphant.fr/en/projects/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://diphant.fr/fr/projects/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://diphant.fr/ar/projects/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://diphant.fr/en/projects/"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://diphant.fr/en/team/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://diphant.fr/en/team/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://diphant.fr/fr/team/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://diphant.fr/ar/team/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://diphant.fr/en/team/"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://diphant.fr/fr/team/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://diphant.fr/en/team/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://diphant.fr/fr/team/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://diphant.fr/ar/team/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://diphant.fr/en/team/"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://diphant.fr/ar/team/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://diphant.fr/en/team/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://diphant.fr/fr/team/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://diphant.fr/ar/team/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://diphant.fr/en/team/"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://diphant.fr/en/contact/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://diphant.fr/en/contact/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://diphant.fr/fr/contact/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://diphant.fr/ar/contact/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://diphant.fr/en/contact/"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://diphant.fr/fr/contact/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://diphant.fr/en/contact/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://diphant.fr/fr/contact/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://diphant.fr/ar/contact/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://diphant.fr/en/contact/"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://diphant.fr/ar/contact/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://diphant.fr/en/contact/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://diphant.fr/fr/contact/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://diphant.fr/ar/contact/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://diphant.fr/en/contact/"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://diphant.fr/en/projects/ai-stories/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://diphant.fr/en/projects/ai-stories/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://diphant.fr/fr/projects/ai-stories/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://diphant.fr/ar/projects/ai-stories/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://diphant.fr/en/projects/ai-stories/"/>
     <priority>0.6</priority>
   </url>
-
-  <!-- Dynamic project pages (Arabic) -->
   <url>
-    <loc>https://diphant.fr/ar/projects/architecture-website</loc>
-    <lastmod>2025-03-01</lastmod>
-    <changefreq>monthly</changefreq>
+    <loc>https://diphant.fr/fr/projects/ai-stories/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://diphant.fr/en/projects/ai-stories/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://diphant.fr/fr/projects/ai-stories/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://diphant.fr/ar/projects/ai-stories/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://diphant.fr/en/projects/ai-stories/"/>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://diphant.fr/ar/projects/ecommerce-webapp</loc>
-    <lastmod>2025-03-01</lastmod>
-    <changefreq>monthly</changefreq>
+    <loc>https://diphant.fr/ar/projects/ai-stories/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://diphant.fr/en/projects/ai-stories/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://diphant.fr/fr/projects/ai-stories/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://diphant.fr/ar/projects/ai-stories/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://diphant.fr/en/projects/ai-stories/"/>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://diphant.fr/ar/projects/online-notes-app</loc>
-    <lastmod>2025-03-01</lastmod>
-    <changefreq>monthly</changefreq>
+    <loc>https://diphant.fr/en/projects/architecture-website/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://diphant.fr/en/projects/architecture-website/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://diphant.fr/fr/projects/architecture-website/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://diphant.fr/ar/projects/architecture-website/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://diphant.fr/en/projects/architecture-website/"/>
     <priority>0.6</priority>
   </url>
-
+  <url>
+    <loc>https://diphant.fr/fr/projects/architecture-website/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://diphant.fr/en/projects/architecture-website/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://diphant.fr/fr/projects/architecture-website/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://diphant.fr/ar/projects/architecture-website/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://diphant.fr/en/projects/architecture-website/"/>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://diphant.fr/ar/projects/architecture-website/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://diphant.fr/en/projects/architecture-website/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://diphant.fr/fr/projects/architecture-website/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://diphant.fr/ar/projects/architecture-website/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://diphant.fr/en/projects/architecture-website/"/>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://diphant.fr/en/projects/e-tendering/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://diphant.fr/en/projects/e-tendering/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://diphant.fr/fr/projects/e-tendering/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://diphant.fr/ar/projects/e-tendering/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://diphant.fr/en/projects/e-tendering/"/>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://diphant.fr/fr/projects/e-tendering/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://diphant.fr/en/projects/e-tendering/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://diphant.fr/fr/projects/e-tendering/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://diphant.fr/ar/projects/e-tendering/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://diphant.fr/en/projects/e-tendering/"/>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://diphant.fr/ar/projects/e-tendering/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://diphant.fr/en/projects/e-tendering/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://diphant.fr/fr/projects/e-tendering/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://diphant.fr/ar/projects/e-tendering/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://diphant.fr/en/projects/e-tendering/"/>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://diphant.fr/en/projects/ecommerce-webapp/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://diphant.fr/en/projects/ecommerce-webapp/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://diphant.fr/fr/projects/ecommerce-webapp/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://diphant.fr/ar/projects/ecommerce-webapp/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://diphant.fr/en/projects/ecommerce-webapp/"/>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://diphant.fr/fr/projects/ecommerce-webapp/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://diphant.fr/en/projects/ecommerce-webapp/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://diphant.fr/fr/projects/ecommerce-webapp/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://diphant.fr/ar/projects/ecommerce-webapp/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://diphant.fr/en/projects/ecommerce-webapp/"/>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://diphant.fr/ar/projects/ecommerce-webapp/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://diphant.fr/en/projects/ecommerce-webapp/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://diphant.fr/fr/projects/ecommerce-webapp/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://diphant.fr/ar/projects/ecommerce-webapp/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://diphant.fr/en/projects/ecommerce-webapp/"/>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://diphant.fr/en/projects/online-notes-app/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://diphant.fr/en/projects/online-notes-app/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://diphant.fr/fr/projects/online-notes-app/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://diphant.fr/ar/projects/online-notes-app/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://diphant.fr/en/projects/online-notes-app/"/>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://diphant.fr/fr/projects/online-notes-app/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://diphant.fr/en/projects/online-notes-app/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://diphant.fr/fr/projects/online-notes-app/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://diphant.fr/ar/projects/online-notes-app/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://diphant.fr/en/projects/online-notes-app/"/>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://diphant.fr/ar/projects/online-notes-app/</loc>
+    <lastmod>2026-12-20</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://diphant.fr/en/projects/online-notes-app/"/>
+    <xhtml:link rel="alternate" hreflang="fr" href="https://diphant.fr/fr/projects/online-notes-app/"/>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://diphant.fr/ar/projects/online-notes-app/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://diphant.fr/en/projects/online-notes-app/"/>
+    <priority>0.6</priority>
+  </url>
 </urlset>

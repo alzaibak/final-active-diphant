@@ -1,19 +1,24 @@
 {
+  "notFound": {
+    "title": "Page introuvable",
+    "description": "La page que vous cherchez n'existe pas ou a été déplacée.",
+    "backHome": "Retour à l'accueil"
+  },
   "projectDetail": {
     "notFound": "Projet introuvable",
     "notFoundDesc": "Le projet que vous recherchez n'existe pas.",
-    "viewAll": "Voir Tous les Projets",
-    "backToProjects": "Retour aux Projets",
-    "keyFeatures": "Fonctionnalités Clés",
+    "viewAll": "Voir tous les projets",
+    "backToProjects": "Retour aux projets",
+    "keyFeatures": "Fonctionnalités clés",
     "featuresSubtitle": "Explorez les principales fonctionnalités de ce projet",
-    "aboutProject": "À Propos de ce Projet",
-    "technologies": "Technologies Utilisées",
+    "aboutProject": "À propos de ce projet",
+    "technologies": "Technologies utilisées",
     "similarProject": "Besoin d'un projet similaire ?",
     "similarProjectCta": "Discutons de votre projet et créons quelque chose d'incroyable ensemble.",
-    "contactUs": "Nous Contacter",
-    "prevProject": "Projet Précédent",
-    "nextProject": "Projet Suivant",
-    "livePreview": "Voir en Direct"
+    "contactUs": "Nous contacter",
+    "prevProject": "Projet précédent",
+    "nextProject": "Projet suivant",
+    "livePreview": "Voir en direct"
   },
   "nav": {
     "home": "Accueil",
@@ -22,16 +27,27 @@
     "projects": "Projets",
      "team": "Équipe",
     "contact": "Contact",
-    "getQuote": "Obtenir un devis"
+    "getQuote": "Obtenir un devis",
+    "themeToLight": "Passer en mode clair",
+    "themeToDark": "Passer en mode sombre",
+    "openMenu": "Ouvrir le menu",
+    "closeMenu": "Fermer le menu"
   },
   "hero": {
     "badge": "Agence digitale créative",
     "title1": "Boostez votre business",
     "title2": "avec nous",
     "subtitle": "Attirez plus de clients grâce à :",
-    "typewriter": ["Sites Web performants", "Applications Web modernes", "Applications Mobiles intuitives", "Marketing Digital efficace"],
+    "typewriter": ["Sites web performants", "Applications web modernes", "Applications mobiles intuitives", "Marketing digital efficace"],
     "cta1": "Obtenir un devis gratuit",
-    "cta2": "Découvrir nos services"
+    "cta2": "Découvrir nos services",
+    "scrollLabel": "Aller à la section À propos",
+    "showcase": {
+      "mainAlt": "MediTender, plateforme d'appels d'offres B2B",
+      "subAlt": "Stories, plateforme de récits interactifs",
+      "caption": "MediTender, plateforme de marchés B2B.",
+      "captionSub": "En médaillon : Stories, récits interactifs."
+    }
   },
   "about": {
     "label": "À propos",
@@ -61,29 +77,29 @@
     }
   },
   "services": {
-    "label": "Nos Services",
+    "label": "Nos services",
     "title": "Solutions digitales pour votre succès",
     "subtitle": "De l'idée au lancement, nous vous accompagnons à chaque étape pour maximiser vos résultats.",
     "cta1": "Démarrer un projet",
     "cta2": "Voir tous les services",
     "items": {
       "websites": {
-        "title": "Sites Web",
-        "description": "Sites Web modernes, rapides et optimisés conçus pour transformer vos visiteurs en clients fidèles",
+        "title": "Sites web",
+        "description": "Sites web modernes, rapides et optimisés conçus pour transformer vos visiteurs en clients fidèles",
         "features": ["Design responsive", "SEO avancé", "Performance optimale", "CMS facile à gérer"]
       },
       "mobile": {
-        "title": "Applications Mobiles",
+        "title": "Applications mobiles",
         "description": "Applications iOS et Android natives ou hybrides pour atteindre vos clients partout.",
         "features": ["iOS & Android natif", "Applications hybrides", "Expérience utilisateur optimisée", "Notifications push"]
       },
       "webapps": {
-        "title": "Applications Web",
+        "title": "Applications web",
         "description": "Solutions web sur mesure, dashboards et outils métiers pour digitaliser vos processus.",
         "features": ["Développement personnalisé", "Dashboards interactifs", "Intégration API", "Architecture scalable"]
       },
       "marketing": {
-        "title": "Marketing Digital",
+        "title": "Marketing digital",
         "description": "Stratégies digitales pour augmenter votre visibilité et vos ventes.",
         "features": ["Stratégie de contenu", "Réseaux sociaux", "Publicité en ligne", "Email marketing"]
       },
@@ -104,7 +120,7 @@
       }
     },
     "process": {
-      "label": "Notre Processus",
+      "label": "Notre processus",
       "title": "Comment nous travaillons",
       "subtitle": "Méthodologie claire pour garantir le succès de chaque projet.",
       "steps": {
@@ -144,7 +160,7 @@
     "subtitle": "Un processus éprouvé pour transformer vos idées en solutions digitales performantes.",
     "steps": {
       "discovery": {
-        "title": "Plannification",
+        "title": "Planification",
         "description": "Nous analysons ensemble vos besoins, votre marché et vos objectifs pour une stratégie personnalisée."
       },
       "design": {
@@ -171,7 +187,7 @@
     "subtitle": "Découvrez nos projets qui illustrent notre créativité et expertise.",
     "viewAll": "Voir tous les projets",
     "backToHome": "Retour à l'accueil",
-    "pageTitle": "Nos Projets",
+    "pageTitle": "Nos projets",
     "pageSubtitle": "Explorez notre portfolio et découvrez comment nous transformons vos idées en projets numériques uniques.",
     "noProjects": "Aucun projet trouvé pour cette catégorie.",
     "ctaTitle": "Prêt à créer votre projet ?",
@@ -203,10 +219,10 @@
     "projectType": "Type de projet",
     "selectProjectType": "Sélectionnez un type",
     "projectTypes": {
-      "website": "Site Web",
-      "webapp": "Application Web",
-      "mobileapp": "Application Mobile",
-      "marketing": "Marketing Digital",
+      "website": "Site web",
+      "webapp": "Application web",
+      "mobileapp": "Application mobile",
+      "marketing": "Marketing digital",
       "design": "Design UI/UX",
       "other": "Autre"
     },
@@ -243,46 +259,46 @@
   "common": {
     "step": "Étape"
   },"serviceProcess": {
-  "title": "Pourquoi Travailler Avec Nous",
+  "title": "Pourquoi travailler avec nous",
   "subtitle": "Des solutions simples qui fonctionnent.",
   "items": {
     "approach": {
-      "title": "On Écoute",
+      "title": "On écoute",
       "description": "On comprend vos besoins et on les réalise."
     },
     "technology": {
-      "title": "Les Bons Outils",
+      "title": "Les bons outils",
       "description": "On utilise la meilleure technologie pour que tout soit rapide et sûr."
     },
     "collaboration": {
-      "title": "Travail d’Équipe",
+      "title": "Travail d’équipe",
       "description": "On travaille avec vous à chaque étape."
     },
     "results": {
-      "title": "Résultats Réels",
-      "description": "On fait que ça marche et on obtient des résultats qui comptent."
+      "title": "Résultats réels",
+      "description": "On fait en sorte que ça marche et on obtient des résultats qui comptent."
     }
   }
 },
   "team": {
   "head": "ÉQUIPE D’EXPERTS",
-  "badge": "Le Fondateur",
+  "badge": "Le fondateur",
   "title1": "La vision derrière",
   "title2": "votre succès",
   "subtitle": "Un expert passionné dédié à transformer votre vision digitale en réalité.",
-    "valuesTitle": "Nos Valeurs",
+    "valuesTitle": "Nos valeurs",
     "valuesSubtitle": "Les principes qui guident tout ce que nous faisons.",
     "roles": {
-      "ceo": "PDG & Fondateur",
-      "cto": "Directeur Technique",
-      "lead_dev": "Développeur Principal",
+      "ceo": "PDG & fondateur",
+      "cto": "Directeur technique",
+      "lead_dev": "Développeur principal",
       "designer": "Designer UI/UX",
-      "marketing": "Directeur Marketing",
-      "pm": "Chef de Projet"
+      "marketing": "Directeur marketing",
+      "pm": "Chef de projet"
     },
   "ceo": {
     "descriptionTitle": "À propos de Mohamad",
-    "description": "Avec plus de 4 ans d'expérience dans le développement de sites web, applications mobiles et stratégies de marketing digital, Alzaibak Mohamad a obtenu un Bachelor en Concepteur Développeur de Solutions Digitales de HETIC. j'ai fondé Diphant pour rendre les technologies digitales accessibles et efficaces pour toutes les entreprises.",
+    "description": "Avec plus de 4 ans d'expérience dans le développement de sites web, applications mobiles et stratégies de marketing digital, Alzaibak Mohamad a obtenu un Bachelor en Concepteur Développeur de Solutions Digitales de HETIC. J'ai fondé Diphant pour rendre les technologies digitales accessibles et efficaces pour toutes les entreprises.",
     "quote": "La technologie doit faciliter la vie des entreprises. Chez Diphant, nous créons des solutions digitales simples, puissantes et efficaces pour aider les entreprises à réussir.",
     "stats": {
       "years": "Années d'expérience",

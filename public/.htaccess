@@ -1,8 +1,30 @@
-RewriteEngine On
-RewriteBase /
+ErrorDocument 404 /404.html
 
-RewriteRule ^index\.html$ - [L]
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteBase /
 
-RewriteCond %{REQUEST_FILENAME} !-f
-RewriteCond %{REQUEST_FILENAME} !-d
-RewriteRule . /index.html [L]
+  # One canonical origin: redirect http:// and/or www.diphant.fr to https://diphant.fr (301, keep path and query string)
+  RewriteCond %{HTTPS} !=on [OR]
+  RewriteCond %{HTTP_HOST} ^www\. [NC]
+  RewriteCond %{HTTP_HOST} ^(?:www\.)?diphant\.fr$ [NC]
+  RewriteRule ^ https://diphant.fr%{REQUEST_URI} [L,R=301]
+
+  # Redirect /index.html to / (301, keep query string)
+  RewriteCond %{THE_REQUEST} \s/index\.html[\s?] [NC]
+  RewriteRule ^index\.html$ / [L,R=301,QSA]
+
+  # Redirect /lang/index.html to /lang/ (and any /path/index.html to /path/) (301, keep query string)
+  RewriteCond %{THE_REQUEST} \s/+(.+?)/index\.html[\s?] [NC]
+  RewriteRule ^(.+)/index\.html$ /$1/ [L,R=301,QSA]
+
+  # Every valid page is prerendered as a real file or folder (e.g. /fr/,
+  # /fr/projects/e-tendering/index.html). There is no catch-all rewrite to
+  # index.html: unknown URLs get a real 404 from ErrorDocument above.
+</IfModule>
+<IfModule mod_dir.c>
+  DirectoryIndex index.html
+</IfModule>
+<IfModule mod_negotiation.c>
+  Options -MultiViews
+</IfModule>

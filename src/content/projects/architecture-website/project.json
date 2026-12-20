@@ -1,0 +1,114 @@
+{
+  "order": 4,
+  "title": {
+    "en": "Showcase Website — Architecture & Design Studio",
+    "fr": "Site vitrine — Cabinet d'architecture & design",
+    "ar": "موقع تعريفي — مكتب هندسة معمارية وتصميم"
+  },
+  "category": "website",
+  "description": {
+    "en": "Elegant showcase website for an architecture studio: projects, team, blog and contact.",
+    "fr": "Site vitrine élégant pour un cabinet d'architecture : projets, équipe, blog et contact.",
+    "ar": "موقع تعريفي أنيق لمكتب هندسة معمارية: المشاريع والفريق والمدونة والتواصل."
+  },
+  "fullDescription": {
+    "en": "Showcase website of an architecture and design collective. It presents completed projects (villas, buildings, commercial spaces), the studio's services, its team, a blog and a contact page. The refined design highlights large project photos, with smooth navigation and full adaptation to phones, tablets and computers. The site is live online.",
+    "fr": "Site vitrine d'un collectif d'architectes et de designers. Il présente les projets réalisés (villas, immeubles, espaces commerciaux), les services du studio, son équipe, un blog et une page de contact. Le design épuré met en valeur les grandes photos des projets, avec une navigation fluide et une adaptation complète aux téléphones, tablettes et ordinateurs. Le site est en ligne.",
+    "ar": "موقع تعريفي لمجموعة من المهندسين المعماريين والمصممين. يعرض المشاريع المنجزة (فلل، مبانٍ، مساحات تجارية)، وخدمات المكتب، وفريقه، ومدونة، وصفحة تواصل. يُبرز التصميم الأنيق صور المشاريع الكبيرة، مع تنقل سلس وتكيّف كامل مع الهواتف والأجهزة اللوحية والحواسيب. الموقع متاح على الإنترنت."
+  },
+  "tags": ["React", "Vite", "Tailwind CSS", "Responsive Design", "SEO"],
+  "year": "2026",
+  "liveUrl": "https://eavoi.com/",
+  "images": [],
+  "captions": {
+    "01-cover.jpg": {
+      "en": "Homepage — architecture shaped by vision",
+      "fr": "Page d'accueil — l'architecture façonnée par la vision",
+      "ar": "الصفحة الرئيسية — عمارة تصنعها الرؤية"
+    },
+    "02-about.jpg": {
+      "en": "About section — exploring spaces",
+      "fr": "Section À propos — explorer les espaces",
+      "ar": "قسم من نحن — استكشاف المساحات"
+    },
+    "03-projects.jpg": {
+      "en": "Projects gallery",
+      "fr": "Galerie de projets",
+      "ar": "معرض المشاريع"
+    },
+    "04-blog.jpg": {
+      "en": "Blog page",
+      "fr": "Page blog",
+      "ar": "صفحة المدونة"
+    },
+    "05-team.jpg": {
+      "en": "Team page",
+      "fr": "Page équipe",
+      "ar": "صفحة الفريق"
+    }
+  },
+  "features": [
+    {
+      "icon": "Smartphone",
+      "title": { "en": "Responsive design", "fr": "Design responsive", "ar": "تصميم متجاوب" },
+      "description": {
+        "en": "The layout adapts to phones, tablets and desktop screens.",
+        "fr": "La mise en page s'adapte aux téléphones, tablettes et écrans d'ordinateur.",
+        "ar": "يتكيف التصميم مع الهواتف والأجهزة اللوحية وشاشات الحاسوب."
+      }
+    },
+    {
+      "icon": "Briefcase",
+      "title": { "en": "Project portfolio", "fr": "Portfolio de projets", "ar": "معرض المشاريع" },
+      "description": {
+        "en": "A visual gallery that showcases architectural projects.",
+        "fr": "Une galerie visuelle qui met en valeur les projets d'architecture.",
+        "ar": "معرض بصري يُبرز المشاريع المعمارية."
+      }
+    },
+    {
+      "icon": "Users",
+      "title": { "en": "Team presentation", "fr": "Présentation de l'équipe", "ar": "عرض الفريق" },
+      "description": {
+        "en": "Clear profiles for the founder and co-founders of the studio.",
+        "fr": "Des profils clairs pour le fondateur et les cofondateurs du studio.",
+        "ar": "ملفات واضحة للمؤسس والشركاء المؤسسين للمكتب."
+      }
+    },
+    {
+      "icon": "FileText",
+      "title": { "en": "Blog & news", "fr": "Blog & actualités", "ar": "المدونة والأخبار" },
+      "description": {
+        "en": "Articles and insights shared by the studio.",
+        "fr": "Articles et réflexions partagés par le studio.",
+        "ar": "مقالات وأفكار يشاركها المكتب."
+      }
+    },
+    {
+      "icon": "MessageSquare",
+      "title": { "en": "Contact page", "fr": "Page contact", "ar": "صفحة التواصل" },
+      "description": {
+        "en": "A direct contact page to turn visitors into clients.",
+        "fr": "Une page de contact directe pour transformer les visiteurs en clients.",
+        "ar": "صفحة تواصل مباشرة لتحويل الزوار إلى عملاء."
+      }
+    },
+    {
+      "icon": "Globe",
+      "title": { "en": "International reach", "fr": "Rayonnement international", "ar": "حضور دولي" },
+      "description": {
+        "en": "An English website built for an international audience.",
+        "fr": "Un site en anglais pensé pour une clientèle internationale.",
+        "ar": "موقع بالإنجليزية موجه لجمهور دولي."
+      }
+    }
+  ],
+  "overview": {
+    "title": { "en": "The showcase website", "fr": "Le site vitrine", "ar": "الموقع التعريفي" },
+    "description": {
+      "en": "A creative website that is easy to use and clear to understand. It works well on phones, tablets and computers. The website shows the studio's work in a simple way, explains what the studio does and helps visitors find information quickly, making the studio easy to discover and contact.",
+      "fr": "Un site créatif, facile à utiliser et simple à comprendre. Il fonctionne bien sur téléphones, tablettes et ordinateurs. Le site montre le travail du studio de manière claire, explique ce que fait le cabinet et aide les visiteurs à trouver rapidement les informations, ce qui rend le studio facile à découvrir et à contacter.",
+      "ar": "موقع إبداعي سهل الاستخدام وواضح الفهم. يعمل جيدًا على الهواتف والأجهزة اللوحية والحواسيب. يعرض أعمال المكتب بطريقة بسيطة، ويشرح ما يقوم به المكتب، ويساعد الزوار على إيجاد المعلومات بسرعة، مما يسهل اكتشاف المكتب والتواصل معه."
+    }
+  }
+}

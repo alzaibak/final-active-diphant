@@ -1,0 +1,146 @@
+{
+  "order": 3,
+  "title": {
+    "en": "E-Commerce — Online Store Platform",
+    "fr": "E-commerce — Plateforme de boutique en ligne",
+    "ar": "تجارة إلكترونية — منصة متجر إلكتروني"
+  },
+  "category": "webapp",
+  "description": {
+    "en": "Online store with product catalogue, cart, secure payment and admin dashboard.",
+    "fr": "Boutique en ligne avec catalogue produits, panier, paiement sécurisé et tableau de bord admin.",
+    "ar": "متجر إلكتروني مع كتالوج منتجات وسلة ودفع آمن ولوحة تحكم."
+  },
+  "fullDescription": {
+    "en": "A complete e-commerce platform to sell products online. Customers browse the catalogue by category, filter and sort products, view detailed product pages, add items to their cart, create an account and pay securely with Stripe. The admin dashboard manages products, orders, customers, stock, promotions, returns and messages. The store is fast, responsive and available in several languages.",
+    "fr": "Une plateforme e-commerce complète pour vendre des produits en ligne. Les clients parcourent le catalogue par catégorie, filtrent et trient les produits, consultent des fiches détaillées, ajoutent au panier, créent un compte et paient en toute sécurité avec Stripe. Le tableau de bord administrateur gère les produits, commandes, clients, stocks, promotions, retours et messages. La boutique est rapide, responsive et disponible en plusieurs langues.",
+    "ar": "منصة تجارة إلكترونية متكاملة لبيع المنتجات عبر الإنترنت. يتصفح العملاء الكتالوج حسب الفئة، ويفلترون المنتجات ويرتبونها، ويطلعون على صفحات مفصلة، ويضيفون إلى السلة، وينشئون حسابًا، ويدفعون بأمان عبر Stripe. تدير لوحة التحكم المنتجات والطلبات والعملاء والمخزون والعروض والمرتجعات والرسائل. المتجر سريع ومتجاوب ومتوفر بعدة لغات."
+  },
+  "tags": ["React", "TypeScript", "Tailwind CSS", "Node.js", "Express", "MySQL", "Stripe"],
+  "year": "2026",
+  "liveUrl": "",
+  "images": [],
+  "captions": {
+    "01-accueil.jpg": {
+      "en": "Homepage",
+      "fr": "Page d'accueil",
+      "ar": "الصفحة الرئيسية"
+    },
+    "02-boutique.jpg": {
+      "en": "Product catalogue",
+      "fr": "Catalogue produits",
+      "ar": "كتالوج المنتجات"
+    },
+    "03-fiche-produit.jpg": {
+      "en": "Product page",
+      "fr": "Fiche produit",
+      "ar": "صفحة المنتج"
+    },
+    "04-panier.jpg": {
+      "en": "Shopping cart",
+      "fr": "Panier",
+      "ar": "سلة التسوق"
+    },
+    "05-admin-dashboard.jpg": {
+      "en": "Admin dashboard",
+      "fr": "Tableau de bord admin",
+      "ar": "لوحة تحكم المسؤول"
+    },
+    "06-admin-commandes.jpg": {
+      "en": "Order management",
+      "fr": "Gestion des commandes",
+      "ar": "إدارة الطلبات"
+    },
+    "07-admin-produits.jpg": {
+      "en": "Product management",
+      "fr": "Gestion des produits",
+      "ar": "إدارة المنتجات"
+    }
+  },
+  "features": [
+    {
+      "icon": "ShoppingCart",
+      "title": { "en": "Easy shopping", "fr": "Achat facile", "ar": "تسوق سهل" },
+      "description": {
+        "en": "Browse products, add to cart and checkout in a few clicks.",
+        "fr": "Parcourir les produits, ajouter au panier et commander en quelques clics.",
+        "ar": "تصفح المنتجات وأضف إلى السلة وأكمل الطلب بنقرات قليلة."
+      }
+    },
+    {
+      "icon": "CreditCard",
+      "title": { "en": "Secure payments", "fr": "Paiements sécurisés", "ar": "مدفوعات آمنة" },
+      "description": {
+        "en": "Fast and secure online payment with Stripe.",
+        "fr": "Paiement en ligne rapide et sécurisé avec Stripe.",
+        "ar": "دفع إلكتروني سريع وآمن عبر Stripe."
+      }
+    },
+    {
+      "icon": "Users",
+      "title": { "en": "Customer accounts", "fr": "Comptes clients", "ar": "حسابات العملاء" },
+      "description": {
+        "en": "Customers create an account, track orders and manage their profile.",
+        "fr": "Les clients créent un compte, suivent leurs commandes et gèrent leur profil.",
+        "ar": "ينشئ العملاء حسابًا ويتابعون الطلبات ويديرون ملفاتهم."
+      }
+    },
+    {
+      "icon": "Search",
+      "title": { "en": "Search & filters", "fr": "Recherche & filtres", "ar": "بحث وفلاتر" },
+      "description": {
+        "en": "Categories, sorting and search to find products quickly.",
+        "fr": "Catégories, tri et recherche pour trouver les produits rapidement.",
+        "ar": "فئات وترتيب وبحث للعثور على المنتجات بسرعة."
+      }
+    },
+    {
+      "icon": "Truck",
+      "title": { "en": "Order tracking", "fr": "Suivi des commandes", "ar": "تتبع الطلبات" },
+      "description": {
+        "en": "Clear order status and delivery information for every purchase.",
+        "fr": "Statut de commande clair et informations de livraison pour chaque achat.",
+        "ar": "حالة طلب واضحة ومعلومات التوصيل لكل عملية شراء."
+      }
+    },
+    {
+      "icon": "Package",
+      "title": { "en": "Stock management", "fr": "Gestion des stocks", "ar": "إدارة المخزون" },
+      "description": {
+        "en": "Manage product availability and quantities from the dashboard.",
+        "fr": "Gérer la disponibilité et les quantités des produits depuis le tableau de bord.",
+        "ar": "إدارة توفر المنتجات وكمياتها من لوحة التحكم."
+      }
+    },
+    {
+      "icon": "BarChart3",
+      "title": { "en": "Admin dashboard", "fr": "Tableau de bord admin", "ar": "لوحة تحكم المسؤول" },
+      "description": {
+        "en": "Track sales, orders, customers and store activity in real time.",
+        "fr": "Suivre les ventes, commandes, clients et l'activité de la boutique en temps réel.",
+        "ar": "متابعة المبيعات والطلبات والعملاء ونشاط المتجر في الوقت الفعلي."
+      }
+    },
+    {
+      "icon": "Store",
+      "title": { "en": "Promotions & returns", "fr": "Promotions & retours", "ar": "عروض ومرتجعات" },
+      "description": {
+        "en": "Create discounts, highlight new products and handle returns.",
+        "fr": "Créer des remises, mettre en avant les nouveautés et gérer les retours.",
+        "ar": "إنشاء خصومات وإبراز الجديد ومعالجة المرتجعات."
+      }
+    }
+  ],
+  "overview": {
+    "title": {
+      "en": "A complete online store",
+      "fr": "Une boutique en ligne complète",
+      "ar": "متجر إلكتروني متكامل"
+    },
+    "description": {
+      "en": "The platform gives a small or medium business a complete online store: a clean storefront for customers and a full back office for the team. Products, orders, payments and customer accounts are handled in one place, on phone, tablet and computer.",
+      "fr": "La plateforme donne à une PME une boutique en ligne complète : une vitrine claire pour les clients et un back-office complet pour l'équipe. Produits, commandes, paiements et comptes clients sont gérés au même endroit, sur téléphone, tablette et ordinateur.",
+      "ar": "تمنح المنصة الشركات الصغيرة والمتوسطة متجرًا إلكترونيًا متكاملًا: واجهة واضحة للعملاء ولوحة إدارة كاملة للفريق. تُدار المنتجات والطلبات والمدفوعات وحسابات العملاء في مكان واحد، على الهاتف واللوحة والحاسوب."
+    }
+  }
+}

@@ -1,0 +1,307 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Maquette B — Diphant (nuit nette)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0B0F17;
+    --surface:#101724;
+    --line:#1E2938;
+    --text:#E8ECF2;
+    --title:#F3F6FA;
+    --muted:#8D9AAE;
+    --accent:#1FA7F5;
+    --accent-ink:#06121C;
+  }
+  *,*::before,*::after{box-sizing:border-box}
+  html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--text);font-family:"Inter",system-ui,sans-serif;font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased}
+  img{display:block;max-width:100%}
+  a{color:inherit;text-decoration:none}
+  h1,h2,h3,h4{font-family:"Sora","Inter",sans-serif;margin:0;font-weight:600;letter-spacing:-.02em;line-height:1.12}
+  p{margin:0}
+  :focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:3px}
+  .wrap{max-width:1320px;margin:0 auto;padding:0 56px}
+
+  /* Header */
+  .site-header{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+  .site-header .wrap{display:flex;align-items:center;justify-content:space-between;height:78px;gap:32px}
+  .logo{font-family:"Sora",sans-serif;font-size:23px;font-weight:700;letter-spacing:-.03em;color:var(--title)}
+  .logo span{color:var(--accent)}
+  .nav{display:flex;gap:32px;font-size:15px;font-weight:500;color:var(--muted)}
+  .nav a{padding:6px 0;border-bottom:1.5px solid transparent;transition:color .2s,border-color .2s}
+  .nav a:hover{color:var(--title);border-color:var(--accent)}
+  .header-right{display:flex;align-items:center;gap:20px}
+  .lang{font-size:14px;font-weight:600;color:var(--text);border:1px solid var(--line);border-radius:8px;padding:8px 12px;line-height:1}
+  .btn{display:inline-flex;align-items:center;justify-content:center;font-family:"Inter",sans-serif;font-weight:600;font-size:15px;line-height:1;border-radius:9px;padding:14px 20px;border:1px solid transparent;cursor:pointer;transition:background-color .2s,border-color .2s,color .2s,transform .2s}
+  .btn:active{transform:translateY(1px)}
+  .btn-accent{background:var(--accent);color:var(--accent-ink)}
+  .btn-accent:hover{background:#57BFFA}
+  .btn-ghost{border-color:var(--line);color:var(--text)}
+  .btn-ghost:hover{border-color:var(--accent);color:var(--accent)}
+  .btn-ink{background:var(--bg);color:#fff}
+  .btn-ink:hover{background:#182234}
+  .btn-lg{padding:17px 26px;font-size:16px}
+
+  /* Hero */
+  .hero .wrap{display:grid;grid-template-columns:1.04fr .96fr;gap:64px;align-items:center;min-height:calc(100vh - 78px);padding-top:44px;padding-bottom:56px}
+  .kicker{font-size:14.5px;font-weight:600;color:var(--accent);margin-bottom:20px}
+  .hero h1{font-size:58px;line-height:1.06;letter-spacing:-.035em;font-weight:700;margin-bottom:24px;color:var(--title);text-wrap:balance}
+  .lede{font-size:18.5px;line-height:1.6;color:var(--muted);max-width:50ch;margin-bottom:34px}
+  .hero-actions{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+  .hero-facts{list-style:none;padding:22px 0 0;margin:40px 0 0;border-top:1px solid var(--line);display:flex;flex-wrap:wrap;gap:12px 36px;font-size:14.5px;color:var(--muted)}
+  .hero-facts strong{color:var(--text);font-weight:600}
+  .hero-visual{position:relative;padding-bottom:80px}
+  .shot{margin:0;overflow:hidden;border-radius:12px;border:1px solid rgba(255,255,255,.1);background:var(--surface);box-shadow:0 44px 80px -36px rgba(0,0,0,.85)}
+  .shot img{width:100%;height:100%;object-fit:cover;object-position:top center}
+  .shot-main{aspect-ratio:16/10;width:100%}
+  .shot-sub{position:absolute;left:-7%;bottom:0;width:46%;aspect-ratio:16/10;border:5px solid var(--bg);border-radius:14px;box-shadow:0 28px 50px -22px rgba(0,0,0,.8);transform:rotate(1.6deg);margin:0}
+  .shot-caption{position:absolute;right:0;bottom:6px;width:50%;font-size:13px;line-height:1.5;color:var(--muted);text-align:right}
+
+  /* Capabilities */
+  .capabilities{border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:34px 0}
+  .capabilities .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:36px}
+  .cap h3{font-size:18px;font-weight:600;margin-bottom:6px;color:var(--title)}
+  .cap p{font-size:14px;line-height:1.55;color:var(--muted)}
+
+  /* Work */
+  .work{padding:88px 0 48px}
+  .section-head{display:flex;align-items:flex-end;justify-content:space-between;gap:40px;margin-bottom:8px}
+  .section-head h2{font-size:46px;font-weight:600;letter-spacing:-.03em;color:var(--title)}
+  .section-head p{font-size:17px;color:var(--muted);max-width:38ch;line-height:1.5}
+  .work-list{margin-top:24px}
+  .work-row{display:grid;grid-template-columns:7fr 5fr;gap:56px;align-items:center;padding:44px 0;border-top:1px solid var(--line)}
+  .work-row.flip .work-media{order:2}
+  .work-row.flip .work-copy{order:1}
+  .work-media{display:block;aspect-ratio:16/10;border-radius:12px;overflow:hidden;border:1px solid var(--line);background:var(--surface);box-shadow:0 30px 60px -30px rgba(0,0,0,.7)}
+  .work-media img{width:100%;height:100%;object-fit:cover;object-position:top left;transition:transform .5s ease}
+  .work-media:hover img{transform:scale(1.03)}
+  .work-copy .cat{font-size:13px;font-weight:600;color:var(--accent);margin-bottom:12px}
+  .work-copy h3{font-size:30px;font-weight:600;letter-spacing:-.025em;line-height:1.15;margin-bottom:14px;color:var(--title)}
+  .work-copy p{font-size:16px;line-height:1.6;color:var(--muted);max-width:44ch;margin-bottom:22px}
+  .work-link{font-size:15px;font-weight:600;color:var(--text);border-bottom:1.5px solid var(--accent);padding-bottom:3px;transition:color .2s}
+  .work-link:hover{color:var(--accent)}
+
+  /* Founder */
+  .founder{background:var(--surface);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:80px 0}
+  .founder .wrap{display:grid;grid-template-columns:260px 1fr;gap:64px;align-items:center}
+  .founder-photo{aspect-ratio:4/5;border-radius:12px;overflow:hidden;border:1px solid var(--line);background:#1A2434;margin:0}
+  .founder-photo img{width:100%;height:100%;object-fit:cover;object-position:center 16%}
+  .founder .kicker{margin-bottom:14px}
+  .founder h2{font-size:34px;font-weight:600;letter-spacing:-.03em;margin-bottom:4px;color:var(--title)}
+  .role{font-size:15px;font-weight:600;color:var(--accent);margin-bottom:22px}
+  blockquote{margin:0 0 20px;font-family:"Sora",sans-serif;font-size:21px;line-height:1.45;font-weight:500;letter-spacing:-.015em;color:var(--text);max-width:60ch}
+  .founder .bio{font-size:16.5px;line-height:1.6;color:var(--muted);max-width:62ch}
+
+  /* CTA + footer */
+  .cta{background:var(--accent);color:var(--accent-ink);padding:60px 0}
+  .cta .wrap{display:flex;align-items:center;justify-content:space-between;gap:40px}
+  .cta h2{font-size:40px;font-weight:700;letter-spacing:-.03em;margin-bottom:8px;color:var(--accent-ink)}
+  .cta p{font-size:16.5px;color:rgba(6,18,28,.78);max-width:46ch}
+  .cta-right{display:flex;align-items:center;gap:24px;flex-shrink:0}
+  .cta .phone{font-size:15px;font-weight:600;color:var(--accent-ink);border-bottom:1px solid rgba(6,18,28,.4);padding-bottom:3px}
+  footer{padding:34px 0}
+  footer .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;font-size:14px;color:var(--muted)}
+  footer nav{display:flex;gap:26px}
+  footer nav a:hover{color:var(--text)}
+
+  @media (max-width:1080px){
+    .wrap{padding:0 28px}
+    .nav{display:none}
+    .hero .wrap{grid-template-columns:1fr;min-height:0;gap:44px;padding-top:40px}
+    .hero h1{font-size:44px}
+    .shot-sub{left:-2%}
+    .capabilities .wrap{grid-template-columns:repeat(2,1fr)}
+    .work-row{grid-template-columns:1fr;gap:28px}
+    .work-row.flip .work-media{order:1}
+    .work-row.flip .work-copy{order:2}
+    .founder .wrap{grid-template-columns:1fr;gap:32px}
+    .founder-photo{max-width:260px}
+    .section-head,.cta .wrap,footer .wrap{flex-direction:column;align-items:flex-start}
+    .cta-right{flex-wrap:wrap}
+  }
+  @media (max-width:640px){
+    .header-right .btn{display:none}
+    .hero h1{font-size:38px}
+    .hero-facts{gap:10px 24px}
+  }
+  @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="logo" href="#" aria-label="Diphant, accueil"><span>Di</span>phant</a>
+    <nav class="nav" aria-label="Navigation principale">
+      <a href="#services">Services</a>
+      <a href="#projets">Projets</a>
+      <a href="#apropos">À propos</a>
+      <a href="#equipe">Équipe</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="header-right">
+      <span class="lang" lang="fr">FR</span>
+      <a class="btn btn-accent" href="#contact">Parlons de votre projet</a>
+    </div>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap">
+      <div class="hero-copy">
+        <p class="kicker">Agence digitale, Bordeaux</p>
+        <h1>Des produits digitaux solides. Pas des promesses.</h1>
+        <p class="lede">Diphant conçoit des sites, des applications et des boutiques en ligne à Bordeaux. Un interlocuteur unique, du premier croquis à la mise en ligne.</p>
+        <div class="hero-actions">
+          <a class="btn btn-accent btn-lg" href="#projets">Voir nos réalisations</a>
+          <a class="btn btn-ghost btn-lg" href="#services">Nos services</a>
+        </div>
+        <ul class="hero-facts">
+          <li><strong>Réponse sous 24 h</strong></li>
+          <li>Devis gratuit</li>
+          <li>FR, EN, AR</li>
+        </ul>
+      </div>
+
+      <div class="hero-visual">
+        <figure class="shot shot-main">
+          <img src="../src/content/projects/e-tendering/01-accueil.jpg" alt="MediTender : plateforme d'appels d'offres B2B" width="1400" height="790">
+        </figure>
+        <figure class="shot shot-sub">
+          <img src="../src/content/projects/ai-stories/01-accueil.jpg" alt="Stories : plateforme de récits interactifs" width="1400" height="790">
+        </figure>
+        <p class="shot-caption">MediTender, plateforme de marchés B2B. En médaillon : Stories, récits interactifs.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="capabilities" id="services">
+    <div class="wrap">
+      <article class="cap">
+        <h3>Sites web</h3>
+        <p>Sites vitrines et boutiques en ligne, rapides et pensés pour convertir.</p>
+      </article>
+      <article class="cap">
+        <h3>Applications mobiles</h3>
+        <p>Applications iOS et Android, natives ou hybrides.</p>
+      </article>
+      <article class="cap">
+        <h3>Applications web</h3>
+        <p>Plateformes métier, tableaux de bord et outils sur mesure.</p>
+      </article>
+      <article class="cap">
+        <h3>Marketing digital</h3>
+        <p>Stratégie de contenu, publicité en ligne et suivi des résultats.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="work" id="projets">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>Projets récents</h2>
+        <p>Quelques produits conçus et développés par Diphant.</p>
+      </div>
+
+      <div class="work-list">
+        <article class="work-row">
+          <a class="work-media" href="#" aria-label="Voir le projet Stories">
+            <img src="../src/content/projects/ai-stories/01-accueil.jpg" alt="Stories : plateforme de récits interactifs" width="1400" height="790" loading="lazy">
+          </a>
+          <div class="work-copy">
+            <p class="cat">Application web</p>
+            <h3>Stories — plateforme de récits interactifs</h3>
+            <p>Lecture par épisodes, quiz interactifs, e-books et tableau de bord d'administration.</p>
+            <a class="work-link" href="#">Voir le projet</a>
+          </div>
+        </article>
+
+        <article class="work-row flip">
+          <a class="work-media" href="#" aria-label="Voir le projet MediTender">
+            <img src="../src/content/projects/e-tendering/01-accueil.jpg" alt="MediTender : plateforme d'appels d'offres B2B" width="1400" height="790" loading="lazy">
+          </a>
+          <div class="work-copy">
+            <p class="cat">Application web</p>
+            <h3>MediTender — plateforme de marchés B2B</h3>
+            <p>Appels d'offres, offres de vendeurs vérifiés, négociation et bons de commande.</p>
+            <a class="work-link" href="#">Voir le projet</a>
+          </div>
+        </article>
+
+        <article class="work-row">
+          <a class="work-media" href="#" aria-label="Voir le projet Boutique">
+            <img src="../src/content/projects/ecommerce-webapp/01-accueil.jpg" alt="Boutique : plateforme e-commerce" width="1400" height="780" loading="lazy">
+          </a>
+          <div class="work-copy">
+            <p class="cat">Application web</p>
+            <h3>Boutique — plateforme e-commerce</h3>
+            <p>Catalogue produits, panier, paiement sécurisé et gestion des commandes.</p>
+            <a class="work-link" href="#">Voir le projet</a>
+          </div>
+        </article>
+
+        <article class="work-row flip">
+          <a class="work-media" href="#" aria-label="Voir le projet EAVOI">
+            <img src="../src/content/projects/architecture-website/01-cover.jpg" alt="EAVOI : site vitrine d'un cabinet d'architecture" width="1440" height="900" loading="lazy">
+          </a>
+          <div class="work-copy">
+            <p class="cat">Site web</p>
+            <h3>EAVOI — site vitrine d'architecture</h3>
+            <p>Projets, équipe, blog et contact pour un cabinet d'architecture.</p>
+            <a class="work-link" href="#">Voir le projet</a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="founder" id="equipe">
+    <div class="wrap">
+      <figure class="founder-photo">
+        <img src="../public/images/personal.png" alt="Mohamad Alzaibak, fondateur de Diphant" width="526" height="935" loading="lazy">
+      </figure>
+      <div>
+        <p class="kicker">Le fondateur</p>
+        <h2>Mohamad Alzaibak</h2>
+        <p class="role">PDG &amp; fondateur</p>
+        <blockquote>« La technologie doit faciliter la vie des entreprises. Chez Diphant, nous créons des solutions simples, puissantes et efficaces pour aider les entreprises à réussir. »</blockquote>
+        <p class="bio">Depuis plus de quatre ans, Mohamad conçoit des sites, des applications et des stratégies digitales pour des entreprises de toutes tailles. Il a fondé Diphant pour rendre la technologie utile et accessible.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta" id="contact">
+    <div class="wrap">
+      <div>
+        <h2>Un projet en tête ? Parlons-en.</h2>
+        <p>Décrivez votre idée. On vous répond sous 24 heures avec une première piste.</p>
+      </div>
+      <div class="cta-right">
+        <a class="phone" href="tel:+33752323502">+33 7 52 32 35 02</a>
+        <a class="btn btn-ink btn-lg" href="#">Demander un devis</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p>© 2026 Diphant — Agence digitale à Bordeaux</p>
+    <nav aria-label="Liens de pied de page">
+      <a href="#services">Services</a>
+      <a href="#projets">Projets</a>
+      <a href="#equipe">Équipe</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</footer>
+
+</body>
+</html>

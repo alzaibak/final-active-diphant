@@ -1,18 +1,20 @@
 import { motion } from "framer-motion";
 import { useParams, Link, useLocation } from "react-router-dom";
 import { useTranslation } from "react-i18next";
-import { ArrowLeft, ArrowRight, Layout, Smartphone, Navigation, Zap,  Briefcase, Calendar, Clock, Building, Tag, Expand, ExternalLink, ShoppingCart, CreditCard, Package, Heart, Dumbbell, TrendingUp, Users, BarChart3, FileText, Lightbulb, Thermometer, Shield } from "lucide-react";
+import { ArrowLeft, ArrowRight, Layout, LayoutDashboard, Smartphone, Navigation, Zap, Briefcase, Calendar, Clock, Building, Tag, Expand, ExternalLink, ShoppingCart, CreditCard, Package, Heart, HeartHandshake, Dumbbell, TrendingUp, Users, BarChart3, FileText, Lightbulb, Thermometer, Shield, Globe, Bot, Sparkles, BookOpen, GraduationCap, Languages, Moon, Search, Lock, UserPlus, Edit, Database, Settings, Handshake, Gavel, ClipboardList, Truck, Store, MessageSquare, Bell, BadgeCheck, Layers, Wallet, ScrollText, Star, CheckCircle } from "lucide-react";
 import { useState, useEffect } from "react";
-import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
 import PageHero from "../components/PageHero";
 import { Button } from "../components/ui/button";
-import { getProjectById, allProjects } from "../../public/data/allProjects";
+import { getProjectById, allProjects } from "../data/allProjects";
 import ImageLightbox from "../components/ImageLightbox";
 import { useLocalizedPath } from "../hooks/useLocalizedPath"; // adjust path
 
 const iconMap: Record<string, React.ElementType> = {
-  ShoppingCart, CreditCard, Briefcase,Layout, Smartphone, Navigation, Zap,  Package, Heart, Dumbbell, TrendingUp, Users, BarChart3, FileText, Lightbulb, Thermometer, Shield
+  ShoppingCart, CreditCard, Briefcase, Layout, LayoutDashboard, Smartphone, Navigation, Zap, Package, Heart, HeartHandshake,
+  Dumbbell, TrendingUp, Users, BarChart3, FileText, Lightbulb, Thermometer, Shield, Globe, Bot, Sparkles, BookOpen,
+  GraduationCap, Languages, Moon, Search, Lock, UserPlus, Edit, Database, Settings, Handshake, Gavel, ClipboardList, Truck,
+  Store, MessageSquare, Bell, BadgeCheck, Layers, Wallet, ScrollText, Star, CheckCircle, Calendar, Clock, Building
 };
 
 export default function ProjectDetail() {
@@ -62,7 +64,6 @@ export default function ProjectDetail() {
 
   return (
     <div className="min-h-screen bg-background">
-      <Navbar />
 
       {/* Lightbox */}
       <ImageLightbox

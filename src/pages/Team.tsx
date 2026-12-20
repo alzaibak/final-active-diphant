@@ -1,7 +1,6 @@
 import { useTranslation } from "react-i18next";
 import { motion } from "framer-motion";
 import { Sparkles, Linkedin, Twitter, Mail, Quote } from "lucide-react";
-import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
 import personalPhoto from "../images/personal.png";
 
@@ -22,7 +21,6 @@ export default function Team() {
 
   return (
     <div className="min-h-screen bg-background">
-      <Navbar />
 
       {/* Hero Section - Same style as home */}
       <section className="relative min-h-[70vh] flex items-center justify-center overflow-hidden bg-hero-gradient pt-20">

@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex, follow" />
+    <title>Page introuvable (404) | Diphant</title>
+    <style>
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        min-height: 100vh;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        padding: 24px;
+        font-family: "Outfit", "Segoe UI", system-ui, -apple-system, Arial, sans-serif;
+        color: #f5f5f7;
+        background: radial-gradient(circle at 20% 10%, rgba(124, 58, 237, 0.35), transparent 45%),
+          radial-gradient(circle at 85% 90%, rgba(249, 115, 22, 0.25), transparent 45%),
+          #0b0b12;
+      }
+      main {
+        width: 100%;
+        max-width: 620px;
+        text-align: center;
+        padding: 48px 32px;
+        border-radius: 24px;
+        border: 1px solid rgba(255, 255, 255, 0.12);
+        background: rgba(255, 255, 255, 0.04);
+      }
+      .code {
+        margin: 0;
+        font-size: 96px;
+        font-weight: 800;
+        line-height: 1;
+        background: linear-gradient(90deg, #a78bfa, #fb923c);
+        -webkit-background-clip: text;
+        background-clip: text;
+        color: transparent;
+      }
+      h1 { margin: 16px 0 12px; font-size: 30px; font-weight: 700; }
+      .lead { margin: 8px 0; font-size: 16px; line-height: 1.5; color: #c7c7d1; }
+      nav { margin-top: 32px; display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; }
+      a {
+        display: inline-block;
+        padding: 12px 22px;
+        border-radius: 999px;
+        font-size: 15px;
+        font-weight: 600;
+        text-decoration: none;
+        color: #0b0b12;
+        background: linear-gradient(90deg, #a78bfa, #fb923c);
+      }
+      a:hover { opacity: 0.9; }
+      a.secondary { color: #f5f5f7; background: rgba(255, 255, 255, 0.08); border: 1px solid rgba(255, 255, 255, 0.18); }
+    </style>
+  </head>
+  <body>
+    <main>
+      <p class="code">404</p>
+      <h1>Page introuvable</h1>
+      <p class="lead">La page que vous cherchez n'existe pas ou a été déplacée.</p>
+      <p class="lead" lang="en">The page you are looking for does not exist or has been moved.</p>
+      <p class="lead" lang="ar" dir="rtl">الصفحة التي تبحث عنها غير موجودة أو تم نقلها.</p>
+      <nav aria-label="Choisir une langue">
+        <a href="/fr/">Accueil — Français</a>
+        <a href="/en/" lang="en">Home — English</a>
+        <a href="/ar/" lang="ar" dir="rtl">الرئيسية — العربية</a>
+        <a class="secondary" href="/">Diphant</a>
+      </nav>
+    </main>
+  </body>
+</html>

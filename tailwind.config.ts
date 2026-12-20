@@ -63,10 +63,6 @@ export default {
           medium: "hsl(var(--navy-medium))",
           light: "hsl(var(--navy-light))",
         },
-        cream: {
-          DEFAULT: "hsl(var(--cream))",
-          muted: "hsl(var(--cream-muted))",
-        },
       },
       fontFamily: {
         outfit: ["Outfit", "sans-serif"],

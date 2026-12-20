@@ -1,0 +1,96 @@
+{
+  "order": 5,
+  "title": {
+    "en": "Online Notes Web Application",
+    "fr": "Application Web de Prise de Notes",
+    "ar": "تطبيق ملاحظات عبر الويب"
+  },
+  "category": "webapp",
+  "description": {
+    "en": "A secure online notes application that allows users to create, manage and organize personal notes.",
+    "fr": "Une application de notes en ligne sécurisée permettant de créer, gérer et organiser ses notes personnelles.",
+    "ar": "تطبيق ملاحظات إلكتروني آمن يتيح إنشاء الملاحظات الشخصية وإدارتها وتنظيمها."
+  },
+  "fullDescription": {
+    "en": "This online notes web application lets users sign up or log in to a personal account and manage notes at any time. Each user has a private dashboard where notes are displayed individually using session-based authentication. Users can add new notes, edit existing ones or delete them easily. The application relies on a MySQL database where user and note data are stored securely.",
+    "fr": "Cette application web de prise de notes permet de créer un compte ou de se connecter pour gérer ses notes personnelles à tout moment. Chaque utilisateur dispose d'un tableau de bord privé où ses notes sont affichées individuellement grâce à la gestion des sessions. Il peut ajouter, modifier ou supprimer ses notes facilement. L'application utilise une base de données MySQL pour stocker les informations des utilisateurs et des notes en toute sécurité.",
+    "ar": "يتيح تطبيق الملاحظات هذا للمستخدمين إنشاء حساب أو تسجيل الدخول لإدارة ملاحظاتهم الشخصية في أي وقت. يحصل كل مستخدم على صفحة خاصة به لعرض ملاحظاته بشكل فردي باستخدام الجلسات. يمكن للمستخدم إضافة الملاحظات وتعديلها أو حذفها بسهولة. يعتمد التطبيق على قاعدة بيانات MySQL لتخزين بيانات المستخدمين والملاحظات بشكل آمن."
+  },
+  "tags": ["HTML", "CSS", "PHP", "MySQL", "Bootstrap"],
+  "year": "2025",
+  "liveUrl": "",
+  "images": [],
+  "captions": {
+    "02-home.jpg": {
+      "en": "Homepage of the application",
+      "fr": "Page d'accueil de l'application",
+      "ar": "الصفحة الرئيسية للتطبيق"
+    },
+    "03-inscription.jpg": {
+      "en": "Sign up modal with validation alerts",
+      "fr": "Fenêtre d'inscription avec alertes de validation",
+      "ar": "نافذة إنشاء حساب مع تنبيهات التحقق"
+    },
+    "04-connexion.jpg": {
+      "en": "Login modal with remember me option",
+      "fr": "Fenêtre de connexion avec option se souvenir de moi",
+      "ar": "نافذة تسجيل الدخول مع خيار تذكرني"
+    },
+    "05-dashboard.jpg": {
+      "en": "User dashboard displaying personal notes",
+      "fr": "Tableau de bord affichant les notes personnelles",
+      "ar": "لوحة تحكم المستخدم لعرض الملاحظات"
+    },
+    "06-nouvelle-note.jpg": {
+      "en": "Create new note page",
+      "fr": "Page de création d'une nouvelle note",
+      "ar": "صفحة إنشاء ملاحظة جديدة"
+    }
+  },
+  "features": [
+    {
+      "icon": "UserPlus",
+      "title": { "en": "User authentication", "fr": "Authentification des utilisateurs", "ar": "نظام تسجيل المستخدمين" },
+      "description": {
+        "en": "Sign up and login system with validation and alerts.",
+        "fr": "Système d'inscription et de connexion avec validation et alertes.",
+        "ar": "نظام إنشاء حساب وتسجيل دخول مع التحقق والتنبيهات."
+      }
+    },
+    {
+      "icon": "Lock",
+      "title": { "en": "Session-based security", "fr": "Sécurité par sessions", "ar": "الأمان باستخدام الجلسات" },
+      "description": {
+        "en": "Each user can only access their own notes.",
+        "fr": "Chaque utilisateur ne peut accéder qu'à ses propres notes.",
+        "ar": "كل مستخدم يمكنه الوصول إلى ملاحظاته فقط."
+      }
+    },
+    {
+      "icon": "Edit",
+      "title": { "en": "Notes management", "fr": "Gestion des notes", "ar": "إدارة الملاحظات" },
+      "description": {
+        "en": "Create, edit and delete notes at any time.",
+        "fr": "Créer, modifier et supprimer des notes à tout moment.",
+        "ar": "إضافة وتعديل وحذف الملاحظات في أي وقت."
+      }
+    },
+    {
+      "icon": "Database",
+      "title": { "en": "Database integration", "fr": "Intégration de base de données", "ar": "الربط مع قاعدة البيانات" },
+      "description": {
+        "en": "MySQL database with Users and Notes tables.",
+        "fr": "Base de données MySQL avec les tables Utilisateurs et Notes.",
+        "ar": "قاعدة بيانات MySQL تحتوي على جدولي المستخدمين والملاحظات."
+      }
+    }
+  ],
+  "overview": {
+    "title": { "en": "Online Notes application", "fr": "Application de notes en ligne", "ar": "تطبيق الملاحظات الإلكتروني" },
+    "description": {
+      "en": "The Online Notes Application is a simple and practical web app designed to help users store their notes securely. With an easy-to-use interface, users can quickly create an account, log in and manage their notes. The system uses a database connection that must be configured before running the app, ensuring data persistence and personalized access for every user.",
+      "fr": "L'application de notes en ligne est une application web simple et pratique conçue pour aider les utilisateurs à stocker leurs notes en toute sécurité. Grâce à une interface facile à utiliser, les utilisateurs peuvent créer un compte, se connecter et gérer leurs notes rapidement. Le système utilise une connexion à une base de données qui doit être configurée avant l'exécution de l'application.",
+      "ar": "تطبيق الملاحظات الإلكتروني هو تطبيق ويب بسيط وعملي يساعد المستخدمين على حفظ ملاحظاتهم بشكل آمن. يتميز بواجهة سهلة الاستخدام تتيح إنشاء حساب وتسجيل الدخول وإدارة الملاحظات بسهولة. يعتمد التطبيق على قاعدة بيانات يجب إعدادها قبل التشغيل لضمان حفظ البيانات وإتاحة الوصول الشخصي لكل مستخدم."
+    }
+  }
+}

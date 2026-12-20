@@ -3,13 +3,10 @@ import { useState } from "react";
 import { useTranslation } from "react-i18next";
 import { ArrowUpRight, Filter } from "lucide-react";
 import { Link, useLocation } from "react-router-dom"; // ← added useLocation
-import Navbar from "../components/Navbar";
 import Footer from "../components/Footer";
 import PageHero from "../components/PageHero";
 import { Button } from "../components/ui/button";
-import { allProjects, categories } from "../../public/data/allProjects";
-
-const categoryKeys = ["all", "website", "webapp", "mobileapp", "marketing"];
+import { allProjects, categoryKeys } from "../data/allProjects";
 
 export default function Projects() {
   const { t, i18n } = useTranslation();
@@ -31,25 +28,12 @@ export default function Projects() {
   // Get localized text helper
   const getText = (obj: { en: string; fr: string; ar: string }) => obj[lang] || obj.en;
 
-  // Category mapping for filtering
-  const getCategoryValue = (key: string): string => {
-    const categoryMap: Record<string, { en: string; fr: string; ar: string }> = {
-      "all": { en: "All", fr: "Tous", ar: "الكل" },
-      "website": { en: "Website", fr: "Site Web", ar: "موقع ويب" },
-      "webapp": { en: "Web Application", fr: "Application Web", ar: "تطبيق ويب" },
-      "mobileapp": { en: "Mobile Application", fr: "Application Mobile", ar: "تطبيق موبايل" },
-      "marketing": { en: "Digital Marketing", fr: "Marketing Digital", ar: "تسويق رقمي" }
-    };
-    return categoryMap[key]?.[lang] || categoryMap[key]?.en || "";
-  };
-
-  const filteredProjects = activeCategory === "all" 
-    ? allProjects 
-    : allProjects.filter(p => getText(p.category) === getCategoryValue(activeCategory));
+  const filteredProjects = activeCategory === "all"
+    ? allProjects
+    : allProjects.filter(p => p.categoryKey === activeCategory);
 
   return (
     <div className="min-h-screen bg-background">
-      <Navbar />
       
       {/* Hero Section */}
       <PageHero

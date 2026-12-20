@@ -1,16 +1,8 @@
-import "@fontsource/outfit/300.css";
-import "@fontsource/outfit/400.css";
-import "@fontsource/outfit/500.css";
-import "@fontsource/outfit/600.css";
-import "@fontsource/outfit/700.css";
-import "@fontsource/outfit/800.css";
-
 import { motion } from "framer-motion";
 import { useInView } from "framer-motion";
 import { useRef } from "react";
 import { useTranslation } from "react-i18next";
 import { Clock, Mail, MessageCircle, Phone } from "lucide-react";
-import Navbar from "../components/Navbar";
 import Hero from "../components/Hero";
 import About from "../components/About";
 import Services from "../components/Services";
@@ -28,7 +20,6 @@ const Index = () => {
 
   return (
     <main className="min-h-screen bg-background">
-      <Navbar />
       <Hero />
       <About />
       <Services />

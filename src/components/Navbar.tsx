@@ -5,6 +5,7 @@ import { Menu, X } from "lucide-react";
 import { Button } from "../components/ui/button";
 import { Link, useLocation } from "react-router-dom";
 import LanguageSwitcher from "./LanguageSwitcher";
+import ThemeToggle from "./ThemeToggle";
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
@@ -60,8 +61,9 @@ export default function Navbar() {
           </div>
 
           {/* Right Side (desktop) */}
-          <div className="hidden md:flex items-center gap-4">
+          <div className="hidden md:flex items-center gap-3">
             <LanguageSwitcher />
+            <ThemeToggle />
             <Button variant="hero" size="default" asChild>
               <Link to={getLocalizedPath("/contact")}>
                 {t("nav.getQuote")}
@@ -70,13 +72,17 @@ export default function Navbar() {
           </div>
 
           {/* Mobile Menu Button */}
-          <div className="flex items-center gap-3 md:hidden">
+          <div className="flex items-center gap-2 md:hidden">
             <LanguageSwitcher />
+            <ThemeToggle />
             <button
               onClick={() => setIsOpen(!isOpen)}
+              aria-label={isOpen ? t("nav.closeMenu") : t("nav.openMenu")}
+              aria-expanded={isOpen}
+              aria-controls="mobile-nav-menu"
               className="p-2 text-foreground"
             >
-              {isOpen ? <X size={24} /> : <Menu size={24} />}
+              {isOpen ? <X size={24} aria-hidden="true" /> : <Menu size={24} aria-hidden="true" />}
             </button>
           </div>
         </div>
@@ -90,6 +96,7 @@ export default function Navbar() {
             animate={{ opacity: 1, height: "auto" }}
             exit={{ opacity: 0, height: 0 }}
             transition={{ duration: 0.3 }}
+            id="mobile-nav-menu"
             className="md:hidden glass border-t border-border"
           >
             <div className="section-container py-6 flex flex-col gap-4">

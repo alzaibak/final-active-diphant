@@ -15,6 +15,11 @@
     "nextProject": "Next Project",
     "livePreview": "Live Preview"
   },
+  "notFound": {
+    "title": "Page not found",
+    "description": "The page you are looking for does not exist or has been moved.",
+    "backHome": "Back to home"
+  },
   "nav": {
     "home": "Home",
     "services": "Services",
@@ -22,7 +27,11 @@
     "projects": "Projects",
     "team": "Team",
     "contact": "Contact",
-    "getQuote": "Get a Quote"
+    "getQuote": "Get a Quote",
+    "themeToLight": "Switch to light mode",
+    "themeToDark": "Switch to dark mode",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu"
   },
   "hero": {
     "badge": "Digital Agency",
@@ -36,7 +45,14 @@
       "Digital Marketing."
     ],
     "cta1": "Get a Free Quote",
-    "cta2": "Explore Our Services"
+    "cta2": "Explore Our Services",
+    "scrollLabel": "Scroll to the About section",
+    "showcase": {
+      "mainAlt": "MediTender, B2B tendering platform",
+      "subAlt": "Stories, interactive storytelling platform",
+      "caption": "MediTender, B2B procurement platform.",
+      "captionSub": "Inset: Stories, interactive storytelling."
+    }
   },
   "about": {
     "label": "About Us",
