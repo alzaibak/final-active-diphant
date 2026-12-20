@@ -251,8 +251,6 @@
     "address": "Address",
     "responseTime": "Response Time",
     "within24h": "Within 24 hours",
-    "unlimitedEmails": "Unlimited Messages",
-    "unlimitedEmailsDesc": "Send as many messages as you want using our free contact form.",
     "formTitle": "Send a Message",
     "fullName": "Full Name",
     "yourName": "Your name",
@@ -281,7 +279,9 @@
     "success": "Message sent successfully",
     "successDesc": "We’ll contact you shortly.",
     "sendAnother": "Send Another Message",
-    "error": "Something went wrong. Please try again."
+    "error": "Something went wrong. Please try again.",
+    "requiredFields": "Please fill in all required fields",
+    "invalidEmail": "Invalid email address"
   },
   "footer": {
     "description": "We help businesses grow with smart digital solutions.",

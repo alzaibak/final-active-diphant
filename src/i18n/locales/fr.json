@@ -139,6 +139,10 @@
         "launch": {
           "title": "Lancement",
           "description": "Tests, mise en ligne et accompagnement pour un lancement réussi."
+        },
+        "support": {
+          "title": "Support",
+          "description": "Assistance continue et maintenance pour assurer la réussite de votre projet sur le long terme."
         }
       }
     },
@@ -206,8 +210,6 @@
     "address": "Adresse",
     "responseTime": "Réponse sous",
     "within24h": "24 heures",
-    "unlimitedEmails": "Emails illimités & gratuits",
-    "unlimitedEmailsDesc": "Formulaire via Web3Forms : 100% gratuit et sans limite d’envoi, recevez +300 messages.",
     "formTitle": "Envoyez-nous un message",
     "fullName": "Nom complet",
     "yourName": "Votre nom",
@@ -236,8 +238,6 @@
     "error": "Erreur lors de l'envoi. Réessayez.",
     "requiredFields": "Veuillez remplir tous les champs obligatoires",
     "invalidEmail": "Adresse email invalide",
-    "setupNote": "Pour activer l'envoi d’emails, créez un compte gratuit sur",
-    "setupNote2": "(30 secondes) et remplacez la clé d’accès dans le code. Gratuit et illimité !",
     "whatsapp": "WhatsApp",
     "whatsappChat": "Discuter sur WhatsApp",
     "addressValue": "33100 Bordeaux, France"
