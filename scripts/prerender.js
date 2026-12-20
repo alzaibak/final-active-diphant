@@ -288,7 +288,7 @@ function startPreviewServer() {
   const preview = spawn(
     'npx',
     ['vite', 'preview', '--port', String(PREVIEW_PORT), '--strictPort', '--host', '127.0.0.1'],
-    { stdio: 'pipe', shell: true, cwd: ROOT }
+    { stdio: 'pipe', shell: true, cwd: ROOT, detached: process.platform !== 'win32' }
   );
   preview.stdout.on('data', (d) => process.stdout.write(`[preview] ${d}`));
   preview.stderr.on('data', (d) => process.stderr.write(`[preview error] ${d}`));
@@ -324,7 +324,12 @@ function killPreview(preview) {
         { stdio: 'ignore' }
       );
     } else if (preview) {
-      preview.kill();
+      // Linux/macOS (CI): kill the whole process group. Killing only the shell leaves
+      // vite alive with the stdout/stderr pipes open, and the build never exits.
+      try { process.kill(-preview.pid, 'SIGKILL'); } catch (e) { /* ignore */ }
+      preview.kill('SIGKILL');
+      preview.stdout?.destroy();
+      preview.stderr?.destroy();
     }
   } catch (e) {
     // ignore
@@ -481,6 +486,8 @@ async function main() {
     process.exit(1);
   }
   console.log('\n🎉 Prerendering complete. Upload the contents of dist/ to Hostinger.');
+  // Exit explicitly so a leftover child process or open pipe cannot keep the build hanging (CI).
+  process.exit(0);
 }
 
 main().catch((err) => {
