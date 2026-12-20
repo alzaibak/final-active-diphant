@@ -28,6 +28,9 @@ jobs:
         run: npm ci
 
       - name: Build site (Vite + prerender + check dist)
+        env:
+          VITE_WEB3FORMS_ACCESS_KEY: ${{ secrets.VITE_WEB3FORMS_ACCESS_KEY }}
+          VITE_WHATSAPP_NUMBER: ${{ secrets.VITE_WHATSAPP_NUMBER }}
         run: npm run build
 
       - name: Deploy dist/ to Hostinger public_html via FTP
