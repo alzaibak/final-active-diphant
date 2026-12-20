@@ -50,20 +50,21 @@ export default function Works() {
                 className="group relative rounded-2xl overflow-hidden border border-border/50 bg-card card-hover cursor-pointer h-full flex flex-col"
               >
                 {/* Project Image */}
-                <div className="relative overflow-hidden">
+                <div className="relative aspect-[16/10] overflow-hidden bg-secondary">
                   <img
                     src={project.images[0]}
                     alt={getText(project.title)}
-                    className="w-full h-full object-fill transition-transform duration-500 group-hover:scale-110"
+                    loading="lazy"
+                    decoding="async"
+                    className="w-full h-full object-cover object-left-top transition-transform duration-500 group-hover:scale-[1.03]"
                   />
-                  <div className="absolute inset-0 bg-gradient-to-t from-card via-card/50 to-transparent" />
                   <span className="absolute top-4 start-4 px-3 py-1 text-xs rounded-full bg-primary/90 text-primary-foreground font-medium">
                     {getText(project.category)}
                   </span>
                 </div>
 
                 {/* Content */}
-                <div className="relative p-6 flex flex-col flex-1 bg-card">
+                <div className="p-6 flex flex-col flex-1 bg-card">
                   <div className="flex-1">
                     <h3 className="text-xl font-semibold text-foreground mb-2 group-hover:text-primary transition-colors duration-300">
                       {getText(project.title)}

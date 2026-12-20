@@ -253,15 +253,22 @@ async function blockExternalRequests(page) {
   });
 }
 
-// Wait until #root and the title stop changing (React finished rendering).
-async function waitForStableRoot(page, timeout = 4000) {
+// Wait until the meaningful DOM signals stop changing (title, number of nodes,
+// headings). Animated elements change their style attributes constantly, so the
+// raw innerHTML length can never be used as a stability signal.
+async function waitForStableRoot(page, timeout = 3000) {
   const start = Date.now();
   let last = '';
   let stable = 0;
   while (Date.now() - start < timeout) {
     const snapshot = await page.evaluate(() => {
       const root = document.querySelector('#root');
-      return `${document.title}|${root ? root.innerHTML.length : 0}|${root ? (root.innerText || '').length : 0}`;
+      const headings = root
+        ? Array.from(root.querySelectorAll('h1'))
+            .map((el) => (el.textContent || '').trim())
+            .join('|')
+        : '';
+      return `${document.title}|${root ? root.querySelectorAll('*').length : 0}|${headings}`;
     });
     if (snapshot === last) {
       stable += 1;
@@ -270,7 +277,7 @@ async function waitForStableRoot(page, timeout = 4000) {
       stable = 0;
       last = snapshot;
     }
-    await sleep(120);
+    await sleep(80);
   }
   return false;
 }
@@ -396,17 +403,19 @@ async function main() {
         // unexpected URL in the HTML) is retried instead of failing the build.
         for (let attempt = 1; attempt <= 2 && !rendered; attempt++) {
           try {
-            await page.goto(url, { waitUntil: 'load', timeout: 45000 });
-            await page
-              .waitForFunction(
-                (expectedLang) =>
-                  document.documentElement.lang === expectedLang &&
-                  (document.querySelector('#root')?.innerText || '').trim().length > 80,
-                { timeout: 15000 },
-                lang
-              )
-              .catch(() => {});
+            await page.goto(url, { waitUntil: 'domcontentloaded', timeout: 45000 });
+            await page.waitForFunction(
+              (expectedLang) =>
+                document.documentElement.lang === expectedLang &&
+                (document.querySelector('#root')?.innerText || '').trim().length > 80,
+              { timeout: 15000 },
+              lang
+            );
             await waitForStableRoot(page);
+            const hasContent = await page.evaluate(
+              () => (document.querySelector('#root')?.innerText || '').trim().length > 80 && Boolean(document.querySelector('#root h1'))
+            );
+            if (!hasContent) throw new Error('empty #root content');
 
             const info = describeRoute({ lang, route, locales, projects });
             const image = info.image;

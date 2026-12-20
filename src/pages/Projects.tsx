@@ -2,7 +2,7 @@ import { motion } from "framer-motion";
 import { useState } from "react";
 import { useTranslation } from "react-i18next";
 import { ArrowUpRight, Filter } from "lucide-react";
-import { Link, useLocation } from "react-router-dom"; // ← added useLocation
+import { Link, useLocation } from "react-router-dom";
 import Footer from "../components/Footer";
 import PageHero from "../components/PageHero";
 import { Button } from "../components/ui/button";
@@ -10,10 +10,9 @@ import { allProjects, categoryKeys } from "../data/allProjects";
 
 export default function Projects() {
   const { t, i18n } = useTranslation();
-  const location = useLocation(); // ← to get current language from URL
+  const location = useLocation();
   const lang = i18n.language as 'en' | 'fr' | 'ar';
   const [activeCategory, setActiveCategory] = useState("all");
-  const [hoveredId, setHoveredId] = useState<string | null>(null);
 
   // Helper to get current language from URL (ensures consistency)
   const currentLang = location.pathname.split("/")[1] || lang;
@@ -34,32 +33,34 @@ export default function Projects() {
 
   return (
     <div className="min-h-screen bg-background">
-      
+
       {/* Hero Section */}
       <PageHero
         badge={t("works.label")}
         title={t("works.pageTitle")}
         subtitle={t("works.pageSubtitle")}
         showBackLink
-        backTo={getLocalizedPath("/")} // ← fixed: back to language‑prefixed home
+        backTo={getLocalizedPath("/")}
         backLabel={t("works.backToHome")}
       />
 
       {/* Filter Section */}
       <section className="py-4 border-b border-border sticky top-16 md:top-20 bg-background/80 backdrop-blur-lg z-40">
         <div className="section-container">
-          <motion.div 
+          <motion.div
             initial={{ opacity: 0, y: 20 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.5, delay: 0.2 }}
             className="flex items-center gap-4 overflow-x-auto pb-2 scrollbar-hide"
           >
-            <Filter className="w-5 h-5 text-muted-foreground flex-shrink-0" />
+            <Filter className="w-5 h-5 text-muted-foreground flex-shrink-0" aria-hidden="true" />
             {categoryKeys.map((key) => (
               <button
                 key={key}
+                type="button"
                 onClick={() => setActiveCategory(key)}
-                className={`px-4 py-2 rounded-full text-sm font-medium whitespace-nowrap transition-all duration-300 ${
+                aria-pressed={activeCategory === key}
+                className={`px-4 py-2 rounded-full text-sm font-medium whitespace-nowrap transition-colors duration-300 ${
                   activeCategory === key
                     ? "bg-primary text-primary-foreground"
                     : "bg-secondary text-secondary-foreground hover:bg-muted"
@@ -75,54 +76,53 @@ export default function Projects() {
       {/* Projects Gallery */}
       <section className="section-padding">
         <div className="section-container">
-          <motion.div layout className="grid md:grid-cols-2 lg:grid-cols-2 gap-6">
+          <motion.div layout className="grid md:grid-cols-2 gap-6">
             {filteredProjects.map((project, index) => (
               <motion.article
                 key={project.id}
                 layout
                 initial={{ opacity: 0, y: 40 }}
                 animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.5, delay: index * 0.1 }}
-                onMouseEnter={() => setHoveredId(project.id)}
-                onMouseLeave={() => setHoveredId(null)}
-                className="group relative rounded-2xl overflow-hidden cursor-pointer card-hover"
+                transition={{ duration: 0.5, delay: index * 0.05 }}
+                className="group relative h-full"
               >
-                {/* Link now uses language‑prefixed path */}
-                <Link to={getLocalizedPath(`/projects/${project.id}`)}>
-                  <div className="aspect-[4/3] overflow-hidden">
-                    <motion.img
-                      src={project.images[0]} 
+                <Link
+                  to={getLocalizedPath(`/projects/${project.id}`)}
+                  className="flex h-full flex-col overflow-hidden rounded-2xl border border-border/60 bg-card card-hover"
+                >
+                  <div className="relative aspect-[16/10] overflow-hidden bg-secondary">
+                    <img
+                      src={project.images[0]}
                       alt={getText(project.title)}
-                      className="object-fill"
-                      animate={{ scale: hoveredId === project.id ? 1.1 : 1 }}
-                      transition={{ duration: 0.4 }}
+                      loading="lazy"
+                      decoding="async"
+                      className="h-full w-full object-cover object-left-top transition-transform duration-500 group-hover:scale-[1.03]"
                     />
-                    <div className="absolute inset-0 bg-gradient-to-t from-background via-background/50 to-transparent opacity-80 group-hover:opacity-90 transition-opacity duration-300" />
+                    <span className="absolute top-4 start-4 px-3 py-1 text-xs rounded-full bg-primary/90 text-primary-foreground font-medium">
+                      {getText(project.category)}
+                    </span>
                   </div>
 
-                  <div className="absolute inset-0 p-6 flex flex-col justify-end">
-                    <span className="text-sm text-primary font-medium mb-2">{getText(project.category)}</span>
+                  <div className="flex flex-1 flex-col p-6">
                     <h3 className="text-xl font-semibold text-foreground mb-2 group-hover:text-primary transition-colors duration-300">
                       {getText(project.title)}
                     </h3>
-                    <p className="text-sm text-muted-foreground mb-4 line-clamp-2">{getText(project.description)}</p>
-                    
-                    <div className="flex items-center justify-between">
+                    <p className="text-sm text-muted-foreground mb-4 line-clamp-2">
+                      {getText(project.description)}
+                    </p>
+
+                    <div className="mt-auto flex items-center justify-between pt-4 border-t border-border/50">
                       <div className="flex flex-wrap gap-2">
                         {project.tags.slice(0, 2).map((tag) => (
-                          <span key={tag} className="px-2 py-1 text-xs rounded-full bg-secondary/80 text-secondary-foreground">
+                          <span key={tag} className="px-2 py-1 text-xs rounded-full bg-secondary text-secondary-foreground">
                             {tag}
                           </span>
                         ))}
                       </div>
-                      
-                      <motion.div
-                        initial={{ scale: 0.8, opacity: 0 }}
-                        animate={hoveredId === project.id ? { scale: 1, opacity: 1 } : { scale: 0.8, opacity: 0 }}
-                        className="w-10 h-10 rounded-full bg-primary flex items-center justify-center"
-                      >
-                        <ArrowUpRight className="w-5 h-5 text-primary-foreground" />
-                      </motion.div>
+
+                      <span className="flex h-10 w-10 items-center justify-center rounded-full bg-primary/10 text-primary transition-colors duration-300 group-hover:bg-primary group-hover:text-primary-foreground">
+                        <ArrowUpRight className="w-5 h-5 rtl:-scale-x-100" aria-hidden="true" />
+                      </span>
                     </div>
                   </div>
                 </Link>

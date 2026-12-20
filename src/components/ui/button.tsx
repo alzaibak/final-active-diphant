@@ -11,8 +11,8 @@ const buttonVariants = cva(
         default: "bg-primary text-primary-foreground hover:bg-primary/90",
         outline: "border border-input hover:bg-accent hover:text-accent-foreground",
         ghost: "hover:bg-accent hover:text-accent-foreground",
-        hero: "bg-gradient-to-r from-pink-500 to-purple-500 text-white hover:from-pink-600 hover:to-purple-600",
-        heroOutline: "border-2 border-pink-500 text-pink-500 hover:bg-pink-500 hover:text-white",
+        hero: "bg-primary text-primary-foreground shadow-sm hover:bg-primary/90",
+        heroOutline: "border-2 border-foreground/20 text-foreground hover:border-primary hover:text-primary",
       },
       size: {
         sm: "h-9 rounded-md px-3 text-sm",
