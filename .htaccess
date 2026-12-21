@@ -28,3 +28,11 @@ ErrorDocument 404 /404.html
 <IfModule mod_negotiation.c>
   Options -MultiViews
 </IfModule>
+
+# HTML: force browser revalidation on every visit (no heuristic cache)
+# Hashed assets (JS/CSS/images) keep their cache policy.
+<IfModule mod_headers.c>
+  <FilesMatch "\.html$">
+    Header set Cache-Control "no-cache, must-revalidate"
+  </FilesMatch>
+</IfModule>
