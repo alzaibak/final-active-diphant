@@ -160,9 +160,7 @@ export default function Team() {
                     <Twitter />
                   </a>
                   <a
-                    href={`mailto:${member.name
-                      .toLowerCase()
-                      .replace(" ", ".")}@diphant.com`}
+                    href="mailto:info@diphant.fr"
                     className="hover:text-primary"
                   >
                     <Mail />
@@ -218,7 +216,7 @@ export default function Team() {
                         <Twitter className="w-4 h-4" />
                       </a>
                       <a
-                        href={`mailto:${member.name.toLowerCase().replace(" ", ".")}@diphant.com`}
+                        href="mailto:info@diphant.fr"
                         className="p-2 rounded-full bg-muted hover:bg-primary/20 hover:text-primary transition-all duration-300"
                       >
                         <Mail className="w-4 h-4" />

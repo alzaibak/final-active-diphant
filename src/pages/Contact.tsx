@@ -80,8 +80,8 @@ export default function Contact() {
                   </div>
                   <div>
                     <div className="font-medium text-foreground">{t("contact.email")}</div>
-                    <a href="mailto:mohamadalzaibak.8@gmail.com" className="text-primary hover:underline">
-                      mohamadalzaibak.8@gmail.com
+                    <a href="mailto:info@diphant.fr" className="text-primary hover:underline">
+                      info@diphant.fr
                     </a>
                   </div>
                 </div>
