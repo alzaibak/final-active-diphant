@@ -26,7 +26,7 @@ const PROJECTS_DIR = path.join(ROOT, 'src/content/projects');
 
 const SITE = 'https://diphant.fr';
 const LANGUAGES = ['en', 'fr', 'ar'];
-const STATIC_ROUTES = ['', 'services', 'projects', 'team', 'contact'];
+const STATIC_ROUTES = ['', 'services', 'projects', 'team', 'contact', 'privacy', 'terms'];
 
 const BRAND = {
   en: {
@@ -136,6 +136,7 @@ async function main() {
     else if (route === 'projects') { title = `${t.works.pageTitle} | ${brand.name}`; description = t.works.pageSubtitle; }
     else if (route === 'team') { title = `${t.team.title1} ${t.team.title2} | ${brand.name}`; description = t.team.subtitle; }
     else if (route === 'contact') { title = `${t.contact.title} | ${brand.name}`; description = t.contact.subtitle; }
+    else if (route === 'privacy' || route === 'terms') { title = `${t.legal[route].title} | ${brand.name}`; description = t.legal[route].subtitle; }
     else if (route.startsWith('projects/')) {
       const project = projects[route.split('/')[1]];
       if (project) {
@@ -197,9 +198,11 @@ async function main() {
       if (!title) errs.push('titre manquant');
       else if (route.startsWith('projects/') && !title.includes(meta.title.split(' | ').slice(0, -1).join(' | '))) errs.push(`titre sans le titre du projet: "${title}"`);
       else if (route === '' && title !== meta.title) errs.push(`titre accueil inattendu: "${title}"`);
+      else if ((route === 'privacy' || route === 'terms') && title !== meta.title) errs.push(`titre ${route} inattendu: "${title}"`);
       if (!desc) errs.push('description manquante');
       else if (route.startsWith('projects/') && desc !== meta.description.trim()) errs.push('description du projet différente de project.json');
       else if (route === '' && desc !== meta.description) errs.push('description accueil inattendue');
+      else if ((route === 'privacy' || route === 'terms') && desc !== meta.description) errs.push(`description ${route} inattendue`);
 
       const canonical = html.match(/<link\s+rel="canonical"\s+href="([^"]+)"/i)?.[1] || '';
       if (canonical !== pageUrl(lang, route)) errs.push(`canonical="${canonical}" au lieu de "${pageUrl(lang, route)}"`);

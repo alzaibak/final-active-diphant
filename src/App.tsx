@@ -29,6 +29,7 @@ import Contact from "./pages/Contact";
 import Services from "./pages/Services";
 import Team from "./pages/Team";
 import NotFound from "./pages/NotFound";
+import Legal from "./pages/Legal";
 import Navbar from "./components/Navbar";
 
 const queryClient = new QueryClient();
@@ -94,6 +95,8 @@ function App() {
               <Route path="services" element={<Services />} />
               <Route path="team" element={<Team />} />
               <Route path="contact" element={<Contact />} />
+              <Route path="privacy" element={<Legal kind="privacy" />} />
+              <Route path="terms" element={<Legal kind="terms" />} />
               <Route path="*" element={<NotFound />} />
             </Route>
           </Routes>

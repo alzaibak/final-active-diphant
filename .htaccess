@@ -18,6 +18,10 @@ ErrorDocument 404 /404.html
   RewriteCond %{THE_REQUEST} \s/+(.+?)/index\.html[\s?] [NC]
   RewriteRule ^(.+)/index\.html$ /$1/ [L,R=301,QSA]
 
+  # Short legal URLs used by Google OAuth: /privacy and /terms -> French pages
+  RewriteRule ^privacy/?$ /fr/privacy/ [L,R=301]
+  RewriteRule ^terms/?$ /fr/terms/ [L,R=301]
+
   # Every valid page is prerendered as a real file or folder (e.g. /fr/,
   # /fr/projects/e-tendering/index.html). There is no catch-all rewrite to
   # index.html: unknown URLs get a real 404 from ErrorDocument above.

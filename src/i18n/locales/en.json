@@ -164,28 +164,27 @@
       "title": "How We Work",
       "subtitle": "A clear and simple process that delivers results.",
       "steps": {
-  "discovery": {
-    "title": "Planning",
-    "description": "We analyze your needs, market, and goals together to create a personalized strategy."
-  },
-  "design": {
-    "title": "Design",
-    "description": "Interactive wireframes and prototypes to validate UX/UI before development."
-  },
-  "development": {
-    "title": "Development",
-    "description": "Technical development using scalable technologies for optimal performance."
-  },
-  "launch": {
-    "title": "Launch",
-    "description": "Thorough testing, optimization, and deployment under the best conditions."
-  },
-  "support": {
-    "title": "Support",
-    "description": "Ongoing assistance and maintenance to ensure long-term project success."
-  }
-}
-
+        "discovery": {
+          "title": "Planning",
+          "description": "We analyze your needs, market, and goals together to create a personalized strategy."
+        },
+        "design": {
+          "title": "Design",
+          "description": "Interactive wireframes and prototypes to validate UX/UI before development."
+        },
+        "development": {
+          "title": "Development",
+          "description": "Technical development using scalable technologies for optimal performance."
+        },
+        "launch": {
+          "title": "Launch",
+          "description": "Thorough testing, optimization, and deployment under the best conditions."
+        },
+        "support": {
+          "title": "Support",
+          "description": "Ongoing assistance and maintenance to ensure long-term project success."
+        }
+      }
     },
     "stats": {
       "projects": "Completed projects",
@@ -261,7 +260,7 @@
     "phonePlaceholder": "+1 234 XXX XXX",
     "projectType": "Project Type",
     "selectProjectType": "Select project type",
-     "whatsapp": "WhatsApp",
+    "whatsapp": "WhatsApp",
     "whatsappChat": "Chat on WhatsApp",
     "addressValue": "33100 Bordeaux, France",
     "projectTypes": {
@@ -287,7 +286,9 @@
     "description": "We help businesses grow with smart digital solutions.",
     "servicesTitle": "Services",
     "companyTitle": "Company",
-    "copyright": "All rights reserved."
+    "copyright": "All rights reserved.",
+    "privacy": "Privacy Policy",
+    "terms": "Terms of Use"
   },
   "categories": {
     "all": "All",
@@ -299,28 +300,29 @@
   },
   "common": {
     "step": "Step"
-  },"serviceProcess": {
-  "title": "Why Work With Us",
-  "subtitle": "Simple solutions that get results.",
-  "items": {
-    "approach": {
-      "title": "We Listen",
-      "description": "We understand what you need and make it happen."
-    },
-    "technology": {
-      "title": "Right Tools",
-      "description": "We use the best technology to make things fast and safe."
-    },
-    "collaboration": {
-      "title": "Teamwork",
-      "description": "We work with you every step of the way."
-    },
-    "results": {
-      "title": "Proven Results",
-      "description": "We make things work and deliver results that matter."
+  },
+  "serviceProcess": {
+    "title": "Why Work With Us",
+    "subtitle": "Simple solutions that get results.",
+    "items": {
+      "approach": {
+        "title": "We Listen",
+        "description": "We understand what you need and make it happen."
+      },
+      "technology": {
+        "title": "Right Tools",
+        "description": "We use the best technology to make things fast and safe."
+      },
+      "collaboration": {
+        "title": "Teamwork",
+        "description": "We work with you every step of the way."
+      },
+      "results": {
+        "title": "Proven Results",
+        "description": "We make things work and deliver results that matter."
+      }
     }
-  }
-},
+  },
   "team": {
     "head": "EXPERT TEAM",
     "badge": "The Founder",
@@ -337,29 +339,102 @@
       "marketing": "Marketing Director",
       "pm": "Project Manager"
     },
-  "ceo": {
-    "descriptionTitle": "About Mohamad",
-    "description": "With over 4 years of experience in web development, mobile applications, and digital marketing strategies, Alzaibak Mohamad holds a Bachelor's degree in Digital Solutions Design and Development from HETIC. I founded Diphant to make digital technologies accessible and effective for all businesses.",
-    "quote": "Technology should make business easier. At Diphant, we create simple, powerful, and effective digital solutions that help companies succeed.",
-    "stats": {
-      "years": "Years of Experience",
-      "projects": "Projects Completed",
-      "passion": "Dedication"
+    "ceo": {
+      "descriptionTitle": "About Mohamad",
+      "description": "With over 4 years of experience in web development, mobile applications, and digital marketing strategies, Alzaibak Mohamad holds a Bachelor's degree in Digital Solutions Design and Development from HETIC. I founded Diphant to make digital technologies accessible and effective for all businesses.",
+      "quote": "Technology should make business easier. At Diphant, we create simple, powerful, and effective digital solutions that help companies succeed.",
+      "stats": {
+        "years": "Years of Experience",
+        "projects": "Projects Completed",
+        "passion": "Dedication"
+      }
+    },
+    "values": {
+      "dedication": {
+        "title": "Dedication",
+        "description": "We put our full effort into making every project a success."
+      },
+      "excellence": {
+        "title": "Excellence",
+        "description": "We aim for quality and efficiency in every project."
+      },
+      "collaboration": {
+        "title": "Collaboration",
+        "description": "We work closely with our clients to achieve their goals."
+      }
     }
   },
-  "values": {
-    "dedication": {
-      "title": "Dedication",
-      "description": "We put our full effort into making every project a success."
+  "legal": {
+    "badge": "Legal information",
+    "privacy": {
+      "title": "Privacy Policy",
+      "subtitle": "How Diphant collects, uses and protects your personal data.",
+      "updated": "Last updated: December 27, 2026",
+      "sections": [
+        {
+          "title": "Data controller",
+          "body": "The website diphant.fr is published by Diphant, a digital agency led by Mohamad Alzaibak, 33100 Bordeaux, France. For any question about your personal data, write to us at mohamadalzaibak.8@gmail.com."
+        },
+        {
+          "title": "Data we collect",
+          "body": "We only collect the data you send us voluntarily through the contact form: name, email address, company name, phone number, project type and message. We may also receive anonymous technical data (browser type, pages visited) to keep the site secure and working properly."
+        },
+        {
+          "title": "Purpose and legal basis",
+          "body": "Your data is used only to answer your request, prepare a quote or perform a contract. Processing is based on your consent and on Diphant's legitimate interest in answering business requests."
+        },
+        {
+          "title": "Recipients",
+          "body": "Your data is never sold or rented. It is shared only with the technical providers that help us run the site: Web3Forms (delivery of contact form messages) and Hostinger (website hosting)."
+        },
+        {
+          "title": "Retention period",
+          "body": "Messages we receive are kept for a maximum of 3 years from the last contact, unless a legal obligation requires a longer period."
+        },
+        {
+          "title": "Your rights",
+          "body": "Under the GDPR, you have the right to access, correct, delete, restrict, object to and transfer your data. You can exercise these rights by writing to mohamadalzaibak.8@gmail.com. You can also file a complaint with the CNIL (cnil.fr)."
+        },
+        {
+          "title": "Cookies",
+          "body": "The site uses no advertising cookies or third-party trackers. Only local data needed for the site to work (chosen language, display theme) is stored in your browser."
+        }
+      ]
     },
-    "excellence": {
-      "title": "Excellence",
-      "description": "We aim for quality and efficiency in every project."
-    },
-    "collaboration": {
-      "title": "Collaboration",
-      "description": "We work closely with our clients to achieve their goals."
+    "terms": {
+      "title": "Terms of Use",
+      "subtitle": "The rules that apply when you use the diphant.fr website.",
+      "updated": "Last updated: December 27, 2026",
+      "sections": [
+        {
+          "title": "Site publisher",
+          "body": "The website diphant.fr is published by Diphant, a digital agency led by Mohamad Alzaibak, 33100 Bordeaux, France. Contact: mohamadalzaibak.8@gmail.com."
+        },
+        {
+          "title": "Hosting",
+          "body": "The site is hosted by Hostinger International Ltd. on servers located in the European Union."
+        },
+        {
+          "title": "Purpose of the site",
+          "body": "The site presents Diphant's activity, services and projects. The information is provided for guidance only and does not constitute a contractual offer."
+        },
+        {
+          "title": "Intellectual property",
+          "body": "All content (text, logos, images, code and projects) is owned by Diphant or its partners. Any reproduction without written permission is prohibited."
+        },
+        {
+          "title": "Liability",
+          "body": "Diphant does its best to keep the site up to date and available, but does not guarantee that it is free of errors or interruptions. Diphant cannot be held liable for any damage linked to the use of the site."
+        },
+        {
+          "title": "External links",
+          "body": "The site may contain links to third-party websites. Diphant does not control these websites and accepts no liability for their content."
+        },
+        {
+          "title": "Governing law",
+          "body": "These terms are governed by French law. In case of dispute, the courts of Bordeaux have jurisdiction, after an attempt to find an amicable solution."
+        }
+      ]
     }
   }
-}
 }

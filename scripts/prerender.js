@@ -22,7 +22,7 @@ const PROJECTS_DIR = path.join(ROOT, 'src/content/projects');
 
 const SITE_URL = 'https://diphant.fr';
 const LANGUAGES = ['en', 'fr', 'ar'];
-const STATIC_ROUTES = ['', 'services', 'projects', 'team', 'contact'];
+const STATIC_ROUTES = ['', 'services', 'projects', 'team', 'contact', 'privacy', 'terms'];
 const PREVIEW_PORT = 4173;
 const PREVIEW_URL = `http://127.0.0.1:${PREVIEW_PORT}`;
 const PREVIEW_ORIGIN = new URL(PREVIEW_URL).origin;
@@ -114,6 +114,9 @@ function describeRoute({ lang, route, locales, projects }) {
   } else if (route === 'contact') {
     title = `${t.contact.title} | ${brand.name}`;
     description = t.contact.subtitle;
+  } else if (route === 'privacy' || route === 'terms') {
+    title = `${t.legal[route].title} | ${brand.name}`;
+    description = t.legal[route].subtitle;
   } else if (route.startsWith('projects/')) {
     const slug = route.split('/')[1];
     const project = projects[slug];

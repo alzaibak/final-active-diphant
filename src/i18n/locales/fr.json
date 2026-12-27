@@ -25,7 +25,7 @@
     "services": "Services",
     "about": "À propos",
     "projects": "Projets",
-     "team": "Équipe",
+    "team": "Équipe",
     "contact": "Contact",
     "getQuote": "Obtenir un devis",
     "themeToLight": "Passer en mode clair",
@@ -38,7 +38,12 @@
     "title1": "Boostez votre business",
     "title2": "avec nous",
     "subtitle": "Attirez plus de clients grâce à :",
-    "typewriter": ["Sites web performants", "Applications web modernes", "Applications mobiles intuitives", "Marketing digital efficace"],
+    "typewriter": [
+      "Sites web performants",
+      "Applications web modernes",
+      "Applications mobiles intuitives",
+      "Marketing digital efficace"
+    ],
     "cta1": "Obtenir un devis gratuit",
     "cta2": "Découvrir nos services",
     "scrollLabel": "Aller à la section À propos",
@@ -86,37 +91,72 @@
       "websites": {
         "title": "Sites web",
         "description": "Sites web modernes, rapides et optimisés conçus pour transformer vos visiteurs en clients fidèles",
-        "features": ["Design responsive", "SEO avancé", "Performance optimale", "CMS facile à gérer"]
+        "features": [
+          "Design responsive",
+          "SEO avancé",
+          "Performance optimale",
+          "CMS facile à gérer"
+        ]
       },
       "mobile": {
         "title": "Applications mobiles",
         "description": "Applications iOS et Android natives ou hybrides pour atteindre vos clients partout.",
-        "features": ["iOS & Android natif", "Applications hybrides", "Expérience utilisateur optimisée", "Notifications push"]
+        "features": [
+          "iOS & Android natif",
+          "Applications hybrides",
+          "Expérience utilisateur optimisée",
+          "Notifications push"
+        ]
       },
       "webapps": {
         "title": "Applications web",
         "description": "Solutions web sur mesure, dashboards et outils métiers pour digitaliser vos processus.",
-        "features": ["Développement personnalisé", "Dashboards interactifs", "Intégration API", "Architecture scalable"]
+        "features": [
+          "Développement personnalisé",
+          "Dashboards interactifs",
+          "Intégration API",
+          "Architecture scalable"
+        ]
       },
       "marketing": {
         "title": "Marketing digital",
         "description": "Stratégies digitales pour augmenter votre visibilité et vos ventes.",
-        "features": ["Stratégie de contenu", "Réseaux sociaux", "Publicité en ligne", "Email marketing"]
+        "features": [
+          "Stratégie de contenu",
+          "Réseaux sociaux",
+          "Publicité en ligne",
+          "Email marketing"
+        ]
       },
       "design": {
         "title": "Design UI/UX",
         "description": "Interfaces utilisateur intuitives et esthétiques pour captiver vos utilisateurs.",
-        "features": ["Wireframes & prototypes", "Design system", "Tests utilisateurs", "Accessibilité"]
+        "features": [
+          "Wireframes & prototypes",
+          "Design system",
+          "Tests utilisateurs",
+          "Accessibilité"
+        ]
       },
       "seo": {
         "title": "Optimisation SEO",
         "description": "Améliorez votre classement dans Google et générez plus de trafic organique.",
-        "features": ["Recherche de mots-clés", "SEO on-page", "SEO technique", "Link building"]
+        "features": [
+          "Recherche de mots-clés",
+          "SEO on-page",
+          "SEO technique",
+          "Link building"
+        ]
       },
       "maintenance": {
         "title": "Maintenance & Support",
         "description": "Assurez le bon fonctionnement et la sécurité de vos projets digitaux.",
-        "features": ["Mises à jour régulières", "Correctifs de sécurité", "Surveillance de la performance", "Correction de bugs"]
+        "features": [
+          "Mises à jour régulières",
+          "Correctifs de sécurité",
+          "Surveillance de la performance",
+          "Correction de bugs"
+        ]
       }
     },
     "process": {
@@ -246,7 +286,9 @@
     "description": "Votre partenaire digital pour transformer vos idées en projets numériques.",
     "servicesTitle": "Services",
     "companyTitle": "Entreprise",
-    "copyright": "Tous droits réservés."
+    "copyright": "Tous droits réservés.",
+    "privacy": "Confidentialité",
+    "terms": "Conditions d'utilisation"
   },
   "categories": {
     "all": "Tous",
@@ -258,34 +300,35 @@
   },
   "common": {
     "step": "Étape"
-  },"serviceProcess": {
-  "title": "Pourquoi travailler avec nous",
-  "subtitle": "Des solutions simples qui fonctionnent.",
-  "items": {
-    "approach": {
-      "title": "On écoute",
-      "description": "On comprend vos besoins et on les réalise."
-    },
-    "technology": {
-      "title": "Les bons outils",
-      "description": "On utilise la meilleure technologie pour que tout soit rapide et sûr."
-    },
-    "collaboration": {
-      "title": "Travail d’équipe",
-      "description": "On travaille avec vous à chaque étape."
-    },
-    "results": {
-      "title": "Résultats réels",
-      "description": "On fait en sorte que ça marche et on obtient des résultats qui comptent."
+  },
+  "serviceProcess": {
+    "title": "Pourquoi travailler avec nous",
+    "subtitle": "Des solutions simples qui fonctionnent.",
+    "items": {
+      "approach": {
+        "title": "On écoute",
+        "description": "On comprend vos besoins et on les réalise."
+      },
+      "technology": {
+        "title": "Les bons outils",
+        "description": "On utilise la meilleure technologie pour que tout soit rapide et sûr."
+      },
+      "collaboration": {
+        "title": "Travail d’équipe",
+        "description": "On travaille avec vous à chaque étape."
+      },
+      "results": {
+        "title": "Résultats réels",
+        "description": "On fait en sorte que ça marche et on obtient des résultats qui comptent."
+      }
     }
-  }
-},
+  },
   "team": {
-  "head": "ÉQUIPE D’EXPERTS",
-  "badge": "Le fondateur",
-  "title1": "La vision derrière",
-  "title2": "votre succès",
-  "subtitle": "Un expert passionné dédié à transformer votre vision digitale en réalité.",
+    "head": "ÉQUIPE D’EXPERTS",
+    "badge": "Le fondateur",
+    "title1": "La vision derrière",
+    "title2": "votre succès",
+    "subtitle": "Un expert passionné dédié à transformer votre vision digitale en réalité.",
     "valuesTitle": "Nos valeurs",
     "valuesSubtitle": "Les principes qui guident tout ce que nous faisons.",
     "roles": {
@@ -296,29 +339,102 @@
       "marketing": "Directeur marketing",
       "pm": "Chef de projet"
     },
-  "ceo": {
-    "descriptionTitle": "À propos de Mohamad",
-    "description": "Avec plus de 4 ans d'expérience dans le développement de sites web, applications mobiles et stratégies de marketing digital, Alzaibak Mohamad a obtenu un Bachelor en Concepteur Développeur de Solutions Digitales de HETIC. J'ai fondé Diphant pour rendre les technologies digitales accessibles et efficaces pour toutes les entreprises.",
-    "quote": "La technologie doit faciliter la vie des entreprises. Chez Diphant, nous créons des solutions digitales simples, puissantes et efficaces pour aider les entreprises à réussir.",
-    "stats": {
-      "years": "Années d'expérience",
-      "projects": "Projets réalisés",
-      "passion": "Dévouement"
+    "ceo": {
+      "descriptionTitle": "À propos de Mohamad",
+      "description": "Avec plus de 4 ans d'expérience dans le développement de sites web, applications mobiles et stratégies de marketing digital, Alzaibak Mohamad a obtenu un Bachelor en Concepteur Développeur de Solutions Digitales de HETIC. J'ai fondé Diphant pour rendre les technologies digitales accessibles et efficaces pour toutes les entreprises.",
+      "quote": "La technologie doit faciliter la vie des entreprises. Chez Diphant, nous créons des solutions digitales simples, puissantes et efficaces pour aider les entreprises à réussir.",
+      "stats": {
+        "years": "Années d'expérience",
+        "projects": "Projets réalisés",
+        "passion": "Dévouement"
+      }
+    },
+    "values": {
+      "dedication": {
+        "title": "Engagement",
+        "description": "Nous mettons tout en œuvre pour la réussite de chaque projet."
+      },
+      "excellence": {
+        "title": "Excellence",
+        "description": "Nous visons la qualité et l’efficacité dans chaque projet."
+      },
+      "collaboration": {
+        "title": "Collaboration",
+        "description": "Nous travaillons main dans la main avec nos clients pour atteindre leurs objectifs."
+      }
     }
-  }, "values": {
-    "dedication": {
-      "title": "Engagement",
-      "description": "Nous mettons tout en œuvre pour la réussite de chaque projet."
+  },
+  "legal": {
+    "badge": "Informations légales",
+    "privacy": {
+      "title": "Politique de confidentialité",
+      "subtitle": "Comment Diphant collecte, utilise et protège vos données personnelles.",
+      "updated": "Dernière mise à jour : 27 décembre 2026",
+      "sections": [
+        {
+          "title": "Responsable du traitement",
+          "body": "Le site diphant.fr est édité par Diphant, agence digitale dirigée par Mohamad Alzaibak, 33100 Bordeaux, France. Pour toute question sur vos données personnelles, écrivez-nous à mohamadalzaibak.8@gmail.com."
+        },
+        {
+          "title": "Données collectées",
+          "body": "Nous collectons uniquement les données que vous nous transmettez volontairement avec le formulaire de contact : nom, adresse e-mail, nom de l'entreprise, numéro de téléphone, type de projet et message. Nous pouvons aussi recevoir des données techniques anonymes (type de navigateur, pages consultées) pour assurer la sécurité et le bon fonctionnement du site."
+        },
+        {
+          "title": "Finalités et base légale",
+          "body": "Vos données servent uniquement à répondre à votre demande, établir un devis ou exécuter un contrat. Le traitement repose sur votre consentement et sur l'intérêt légitime de Diphant à répondre aux demandes commerciales."
+        },
+        {
+          "title": "Destinataires",
+          "body": "Vos données ne sont jamais vendues ni louées. Elles sont transmises uniquement aux prestataires techniques qui nous aident à faire fonctionner le site : Web3Forms (acheminement des messages du formulaire) et Hostinger (hébergement du site)."
+        },
+        {
+          "title": "Durée de conservation",
+          "body": "Les messages reçus sont conservés au maximum 3 ans à compter du dernier contact, sauf obligation légale contraire."
+        },
+        {
+          "title": "Vos droits",
+          "body": "Conformément au RGPD, vous disposez d'un droit d'accès, de rectification, d'effacement, de limitation, d'opposition et de portabilité de vos données. Vous pouvez exercer ces droits en nous écrivant à mohamadalzaibak.8@gmail.com. Vous pouvez aussi déposer une réclamation auprès de la CNIL (cnil.fr)."
+        },
+        {
+          "title": "Cookies",
+          "body": "Le site n'utilise aucun cookie publicitaire ni traceur tiers. Seules des données locales nécessaires au fonctionnement (langue choisie, thème d'affichage) sont enregistrées dans votre navigateur."
+        }
+      ]
     },
-    "excellence": {
-      "title": "Excellence",
-      "description": "Nous visons la qualité et l’efficacité dans chaque projet."
-    },
-    "collaboration": {
-      "title": "Collaboration",
-      "description": "Nous travaillons main dans la main avec nos clients pour atteindre leurs objectifs."
+    "terms": {
+      "title": "Conditions d'utilisation",
+      "subtitle": "Les règles qui encadrent l'utilisation du site diphant.fr.",
+      "updated": "Dernière mise à jour : 27 décembre 2026",
+      "sections": [
+        {
+          "title": "Éditeur du site",
+          "body": "Le site diphant.fr est édité par Diphant, agence digitale dirigée par Mohamad Alzaibak, 33100 Bordeaux, France. Contact : mohamadalzaibak.8@gmail.com."
+        },
+        {
+          "title": "Hébergement",
+          "body": "Le site est hébergé par Hostinger International Ltd., sur des serveurs situés dans l'Union européenne."
+        },
+        {
+          "title": "Objet du site",
+          "body": "Le site présente l'activité, les services et les réalisations de Diphant. Les informations sont fournies à titre indicatif et ne constituent pas une offre contractuelle."
+        },
+        {
+          "title": "Propriété intellectuelle",
+          "body": "L'ensemble des contenus (textes, logos, images, codes et réalisations) est la propriété de Diphant ou de ses partenaires. Toute reproduction sans autorisation écrite est interdite."
+        },
+        {
+          "title": "Responsabilité",
+          "body": "Diphant fait son possible pour garder le site à jour et disponible, sans garantir l'absence d'erreurs ou d'interruption. Diphant ne peut être tenu responsable d'un dommage lié à l'utilisation du site."
+        },
+        {
+          "title": "Liens externes",
+          "body": "Le site peut contenir des liens vers des sites tiers. Diphant ne contrôle pas ces sites et décline toute responsabilité quant à leur contenu."
+        },
+        {
+          "title": "Droit applicable",
+          "body": "Les présentes conditions sont soumises au droit français. En cas de litige, les tribunaux de Bordeaux sont compétents, après recherche d'une solution amiable."
+        }
+      ]
     }
   }
 }
-}
-
