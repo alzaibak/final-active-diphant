@@ -36,7 +36,7 @@ export default function LanguageSwitcher() {
     }
 
     const newPath = pathSegments.filter((segment) => segment !== "").join("/");
-    navigate(`/${newPath}`);
+    navigate(`/${newPath}/`);
   };
 
   return (

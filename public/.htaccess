@@ -18,6 +18,13 @@ ErrorDocument 404 /404.html
   RewriteCond %{THE_REQUEST} \s/+(.+?)/index\.html[\s?] [NC]
   RewriteRule ^(.+)/index\.html$ /$1/ [L,R=301,QSA]
 
+  # Old language query URLs: /?lang=fr -> /fr/ (301)
+  RewriteCond %{QUERY_STRING} (?:^|&)lang=(en|fr|ar)(?:&|$) [NC]
+  RewriteRule ^$ /%1/ [L,R=301]
+
+  # Old URLs without language prefix: /team -> /en/team/, /projects/x -> /en/projects/x/ (301)
+  RewriteRule ^((?:services|projects|team|contact)(?:/[^/]+)*?)/?$ /en/$1/ [L,R=301]
+
   # Short legal URLs used by Google OAuth: /privacy and /terms -> French pages
   RewriteRule ^privacy/?$ /fr/privacy/ [L,R=301]
   RewriteRule ^terms/?$ /fr/terms/ [L,R=301]

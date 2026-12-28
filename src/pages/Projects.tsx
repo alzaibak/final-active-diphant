@@ -2,7 +2,8 @@ import { motion } from "framer-motion";
 import { useState } from "react";
 import { useTranslation } from "react-i18next";
 import { ArrowUpRight, Filter } from "lucide-react";
-import { Link, useLocation } from "react-router-dom";
+import { Link } from "react-router-dom";
+import { useLocalizedPath } from "../hooks/useLocalizedPath";
 import Footer from "../components/Footer";
 import PageHero from "../components/PageHero";
 import { Button } from "../components/ui/button";
@@ -10,19 +11,9 @@ import { allProjects, categoryKeys } from "../data/allProjects";
 
 export default function Projects() {
   const { t, i18n } = useTranslation();
-  const location = useLocation();
   const lang = i18n.language as 'en' | 'fr' | 'ar';
   const [activeCategory, setActiveCategory] = useState("all");
-
-  // Helper to get current language from URL (ensures consistency)
-  const currentLang = location.pathname.split("/")[1] || lang;
-
-  // Helper to build a language‑prefixed path
-  const getLocalizedPath = (path: string) => {
-    if (path.startsWith(`/${currentLang}`)) return path;
-    if (path.startsWith("/#")) return `/${currentLang}${path}`;
-    return `/${currentLang}${path}`;
-  };
+  const getLocalizedPath = useLocalizedPath();
 
   // Get localized text helper
   const getText = (obj: { en: string; fr: string; ar: string }) => obj[lang] || obj.en;

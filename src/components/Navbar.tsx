@@ -3,23 +3,15 @@ import { useTranslation } from "react-i18next";
 import { motion, AnimatePresence } from "framer-motion";
 import { Menu, X } from "lucide-react";
 import { Button } from "../components/ui/button";
-import { Link, useLocation } from "react-router-dom";
+import { Link } from "react-router-dom";
 import LanguageSwitcher from "./LanguageSwitcher";
 import ThemeToggle from "./ThemeToggle";
+import { useLocalizedPath } from "../hooks/useLocalizedPath";
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
-  const { t, i18n } = useTranslation();
-  const location = useLocation();
-
-  // Extract current language from URL (e.g., "en" from "/en/projects")
-  const currentLang = location.pathname.split("/")[1] || i18n.language;
-
-  const getLocalizedPath = (path: string) => {
-    if (path.startsWith(`/${currentLang}`)) return path;
-    if (path.startsWith("/#")) return `/${currentLang}${path}`;
-    return `/${currentLang}${path}`;
-  };
+  const { t } = useTranslation();
+  const getLocalizedPath = useLocalizedPath();
 
   const navLinks = [
     { name: t("nav.home"), href: "/" },

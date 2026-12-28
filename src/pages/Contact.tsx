@@ -11,12 +11,14 @@ import {
 } from "lucide-react";
 import Footer from "../components/Footer";
 import ContactForm from "../components/ContactForm";
+import { useLocalizedPath } from "../hooks/useLocalizedPath";
 
 // WhatsApp number (with country code, no spaces or dashes)
 const WHATSAPP_NUMBER = import.meta.env.VITE_WHATSAPP_NUMBER || "";
 
 export default function Contact() {
   const { t } = useTranslation();
+  const getLocalizedPath = useLocalizedPath();
 
   const openWhatsApp = () => {
     const message = encodeURIComponent(t("contact.messagePlaceholder"));
@@ -39,7 +41,7 @@ export default function Contact() {
             className="text-center max-w-3xl mx-auto"
           >
             <Link
-              to="/"
+              to={getLocalizedPath("/")}
               className="inline-flex items-center gap-2 text-muted-foreground hover:text-primary transition-colors mb-6"
             >
               <ArrowLeft className="w-4 h-4 rtl:rotate-180" />

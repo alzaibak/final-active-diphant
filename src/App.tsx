@@ -51,7 +51,7 @@ function LanguageWrapper() {
   useEffect(() => {
     // If language is not supported, redirect to a valid default
     if (lang && !supportedLangs.includes(lang)) {
-      navigate(`/${getDefaultLanguage()}`, { replace: true });
+      navigate(`/${getDefaultLanguage()}/`, { replace: true });
       return;
     }
 
@@ -85,7 +85,7 @@ function App() {
             {/* Redirect root to user's preferred language */}
             <Route
               path="/"
-              element={<Navigate to={`/${getDefaultLanguage()}`} replace />}
+              element={<Navigate to={`/${getDefaultLanguage()}/`} replace />}
             />
             {/* Language‑aware routes */}
             <Route path="/:lang" element={<LanguageWrapper />}>

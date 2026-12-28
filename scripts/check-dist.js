@@ -280,6 +280,8 @@ async function main() {
   check('301 http/www -> https://diphant.fr (chemin + paramètres conservés)', /RewriteCond %\{HTTPS\} !=on \[OR\]\s*\r?\n\s*RewriteCond %\{HTTP_HOST\} \^www\\\. \[NC\]\s*\r?\n\s*RewriteCond %\{HTTP_HOST\} \^\(\?:www\\\.\)\?diphant\\\.fr\$ \[NC\]\s*\r?\n\s*RewriteRule \^ https:\/\/diphant\.fr%\{REQUEST_URI\} \[L,R=301\]/.test(htaccess));
   check('301 /index.html -> /', /RewriteCond %\{THE_REQUEST\} \\s\/index\\\.html\[\\s\?\] \[NC\]\s*\r?\n\s*RewriteRule \^index\\\.html\$ \/ \[L,R=301,QSA\]/.test(htaccess));
   check('301 /*/index.html -> /*/', /RewriteCond %\{THE_REQUEST\} \\s\/\+\(\.\+\?\)\/index\\\.html\[\\s\?\] \[NC\]\s*\r?\n\s*RewriteRule \^\(\.\+\)\/index\\\.html\$ \/\$1\/ \[L,R=301,QSA\]/.test(htaccess));
+  check('301 /?lang=xx -> /xx/ (anciennes URL de langue)', /RewriteCond %\{QUERY_STRING\} \(\?:\^\|&\)lang=\(en\|fr\|ar\)\(\?:&\|\$\) \[NC\]\s*\r?\n\s*RewriteRule \^\$ \/%1\/ \[L,R=301\]/.test(htaccess));
+  check('301 anciennes URL sans langue -> /en/...', htaccess.includes('RewriteRule ^((?:services|projects|team|contact)(?:/[^/]+)*?)/?$ /en/$1/ [L,R=301]'));
   check('Pas de repli automatique vers index.html (vrai 404)', !/RewriteRule\s+\.\s+\/index\.html/.test(htaccess));
   check('DirectoryIndex index.html', /DirectoryIndex index\.html/.test(htaccess));
   check('Options -MultiViews', /Options -MultiViews/.test(htaccess));
@@ -292,6 +294,10 @@ async function main() {
     }
     const [uriPath, query] = rawPath.split('?');
     const q = query ? `?${query}` : '';
+    const langParam = query && query.match(/(?:^|&)lang=(en|fr|ar)(?:&|$)/i);
+    if (uriPath === '/' && langParam) return { status: 301, location: SITE + `/${langParam[1].toLowerCase()}/` };
+    const oldRoute = uriPath.match(/^\/((?:services|projects|team|contact)(?:\/[^/]+)*?)\/?$/);
+    if (oldRoute) return { status: 301, location: `${SITE}/en/${oldRoute[1]}/` };
     if (/^\/index\.html$/i.test(uriPath)) return { status: 301, location: `/${q}` };
     const m = uriPath.match(/^\/(.+?)\/index\.html$/i);
     if (m) return { status: 301, location: `/${m[1]}/${q}` };
@@ -319,6 +325,10 @@ async function main() {
   for (const [s, h, u] of canonicalCases) {
     const r = simulate(s, h, u);
     check(`${s}://${h}${u} -> 301 ${SITE}${u}`, r.status === 301 && r.location === SITE + u, `${r.status} ${r.location || ''}`);
+  }
+  for (const [u, expected] of [['/?lang=fr', SITE + '/fr/'], ['/?lang=ar', SITE + '/ar/'], ['/?lang=en', SITE + '/en/'], ['/team', SITE + '/en/team/'], ['/projects/ecommerce-webapp', SITE + '/en/projects/ecommerce-webapp/'], ['/services', SITE + '/en/services/']]) {
+    const r = simulate('https', 'diphant.fr', u);
+    check(`https://diphant.fr${u} -> 301 ${expected}`, r.status === 301 && r.location === expected, `${r.status} ${r.location || ''}`);
   }
   for (const [u, expected] of [['/index.html', '/'], ['/fr/index.html', '/fr/'], ['/en/index.html', '/en/'], ['/ar/index.html', '/ar/'], ['/fr/index.html?utm=1', '/fr/?utm=1']]) {
     const r = simulate('https', 'diphant.fr', u);

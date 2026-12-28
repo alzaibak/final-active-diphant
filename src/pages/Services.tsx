@@ -3,7 +3,6 @@ import { useInView } from "framer-motion";
 import { useRef } from "react";
 import { Link } from "react-router-dom";
 import { useTranslation } from "react-i18next";
-import { useLocation } from "react-router-dom";  // <-- added for language detection
 import { 
   Globe, 
   Smartphone, 
@@ -25,6 +24,7 @@ import Footer from "../components/Footer";
 import PageHero from "../components/PageHero";
 import ServiceProcess from "../components/ServiceProcess";
 import { Button } from "../components/ui/button";
+import { useLocalizedPath } from "../hooks/useLocalizedPath";;
 
 const serviceIcons: Record<string, React.ElementType> = {
   websites: Globe,
@@ -72,17 +72,8 @@ const itemVariants = {
 };
 
 export default function Services() {
-  const { t, i18n } = useTranslation();
-  const location = useLocation();
-
-  // ----- Language‑aware path builder -----
-  const currentLang = location.pathname.split("/")[1] || i18n.language;
-  const getLocalizedPath = (path: string) => {
-    if (path.startsWith(`/${currentLang}`)) return path;
-    if (path.startsWith("/#")) return `/${currentLang}${path}`;
-    return `/${currentLang}${path}`;
-  };
-  // -----------------------------------------------------------
+  const { t } = useTranslation();
+  const getLocalizedPath = useLocalizedPath();
 
   const servicesRef = useRef(null);
   const processRef = useRef(null);
